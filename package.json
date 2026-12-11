@@ -1,0 +1,18 @@
+{
+  "name": "que-cuela-o-no-cuela",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "¿Cuela o no cuela? Juego web de una sola página: verdades y mentiras con 10 segundos por afirmación.",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/data.test.mjs tests/game.test.mjs tests/build.test.mjs",
+    "test:e2e": "playwright test tests/e2e.spec.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

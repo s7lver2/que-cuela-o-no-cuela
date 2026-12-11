@@ -1,0 +1,392 @@
+[
+  {
+    "id": "prog-001",
+    "topic": "programacion",
+    "statement": "HTML es un lenguaje de marcado que usa etiquetas para describir la estructura de una página web y no un lenguaje de programación.",
+    "answer": true,
+    "explanation": "HTML define encabezados, párrafos, enlaces e imágenes mediante etiquetas; la lógica ejecutable la aporta JavaScript y el diseño CSS. Por eso HTML no calcula nada por sí solo.",
+    "source": {
+      "title": "HTML: HyperText Markup Language",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "publisher": "MDN Web Docs",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-002",
+    "topic": "programacion",
+    "statement": "CSS fue propuesto por Håkon Wium Lie en 1994 para separar la presentación del contenido de las páginas web.",
+    "answer": true,
+    "explanation": "Wium Lie lo presentó en CERN en octubre de 1994; la W3C publicó CSS1 en 1996. La idea era aplicar el estilo sobre el HTML sin mezclarlo con la estructura del documento.",
+    "source": {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html",
+      "publisher": "W3C",
+      "year": 1994
+    }
+  },
+  {
+    "id": "prog-003",
+    "topic": "programacion",
+    "statement": "Python lo creó Guido van Rossum en CWI y su versión 0.9.0 se publicó en febrero de 1991.",
+    "answer": true,
+    "explanation": "Van Rossum empezó el lenguaje en las vacaciones de 1989 y lo difundió por Usenet el 20 de febrero de 1991. Su nombre viene del grupo de comedia británica, no de la serpiente.",
+    "source": {
+      "title": "A Brief Timeline of Python",
+      "url": "https://gvanrossum.github.io/python-history/a-brief-timeline-of-python.html",
+      "publisher": "The History of Python (Guido van Rossum)",
+      "year": 1991
+    }
+  },
+  {
+    "id": "prog-004",
+    "topic": "programacion",
+    "statement": "JavaScript fue prototipado por Brendan Eich en Netscape en unos diez días durante mayo de 1995.",
+    "answer": true,
+    "explanation": "Eich lo escribía para añadir interactividad a las páginas y presentarlo como un lenguaje ligero complementario de Java. El nombre se eligió por marketing, no por una relación técnica.",
+    "source": {
+      "title": "New JavaScript Engine Module Owner",
+      "url": "https://brendaneich.com/2011/06/new-javascript-engine-module-owner",
+      "publisher": "Brendan Eich",
+      "year": 1995
+    }
+  },
+  {
+    "id": "prog-005",
+    "topic": "programacion",
+    "statement": "C lo diseñó Dennis Ritchie en Bell Labs entre 1969 y 1973 como lenguaje para escribir el sistema operativo Unix.",
+    "answer": true,
+    "explanation": "Ritchie partió del lenguaje B de Ken Thompson y añadió tipos y estructuras de datos. Esa portabilidad ayudó a que Unix se adaptara a varios equipos.",
+    "source": {
+      "title": "The Development of the C Language",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.html",
+      "publisher": "Bell Labs",
+      "year": 1993
+    }
+  },
+  {
+    "id": "prog-006",
+    "topic": "programacion",
+    "statement": "Las notas de Ada Lovelace de 1843 incluyen un algoritmo para calcular los números de Bernoulli, considerado el primer programa de computador.",
+    "answer": true,
+    "explanation": "Lovelace amplió la traducción de un texto de Menabrea sobre el Analítico de Babbage. Su Nota G describe los pasos para calcular esos números aunque la máquina nunca se construyera.",
+    "source": {
+      "title": "Ada Lovelace",
+      "url": "https://www.computerhistory.org/babbage/adalovelace",
+      "publisher": "Computer History Museum",
+      "year": 1843
+    }
+  },
+  {
+    "id": "prog-007",
+    "topic": "programacion",
+    "statement": "El código de estado HTTP 404 indica que el servidor no encontró el recurso solicitado, no necesariamente que la página se haya borrado.",
+    "answer": true,
+    "explanation": "El servidor pudo responder 404 por una URL mal escrita, un archivo movido sin redirección o un recurso inexistente. El código no distingue entre esos casos ni si la desaparición es temporal.",
+    "source": {
+      "title": "404 Not Found",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+      "publisher": "MDN Web Docs",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-008",
+    "topic": "programacion",
+    "statement": "HTTPS es HTTP transmitido sobre una conexión cifrada con TLS, no un protocolo completamente distinto.",
+    "answer": true,
+    "explanation": "El cifrado cubre todo el mensaje, incluidas las cabeceras y los datos del cuerpo, y también autentica el servidor con un certificado. HTTP sin TLS viaja en texto claro.",
+    "source": {
+      "title": "HTTPS",
+      "url": "https://en.wikipedia.org/wiki/HTTPS",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-009",
+    "topic": "programacion",
+    "statement": "JPEG usa compresión con pérdida, por lo que guardar y volver a guardar una imagen puede degradarla.",
+    "answer": true,
+    "explanation": "Cada compresión JPEG descarta información visual que el ojo humano percibirá con menos intensidad. PNG, en cambio, es sin pérdida y suele ser más pesado para fotografías.",
+    "source": {
+      "title": "JPEG",
+      "url": "https://en.wikipedia.org/wiki/JPEG",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-010",
+    "topic": "programacion",
+    "statement": "La memoria RAM es volátil: si se apaga el equipo, se pierde el contenido que guardaba.",
+    "answer": true,
+    "explanation": "RAM almacena datos y programas en ejecución con electricidad, no de forma permanente. Por eso el disco o el SSD conservan los archivos al apagar y la RAM se vacía.",
+    "source": {
+      "title": "Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-011",
+    "topic": "programacion",
+    "statement": "Un compilador traduce el código fuente a otro formato, como código de máquina, antes de que el programa se ejecute.",
+    "answer": true,
+    "explanation": "Ese paso permite detectar errores y generar un ejecutable independiente del lenguaje de origen. Un intérprete, en cambio, ejecuta las instrucciones más o menos directamente.",
+    "source": {
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-012",
+    "topic": "programacion",
+    "statement": "Git lo creó Linus Torvalds en 2005 para control de versiones del kernel de Linux.",
+    "answer": true,
+    "explanation": "Torvalds necesitaba un sistema rápido y distribuido para el desarrollo del kernel. Git permite trabajar en ramas y fusionar cambios sin un servidor central obligatorio.",
+    "source": {
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-013",
+    "topic": "programacion",
+    "statement": "Una dirección IPv4 tiene 32 bits, lo que ofrece unas 4.300 millones de combinaciones posibles.",
+    "answer": true,
+    "explanation": "Con 32 bits hay 2 elevado a 32 direcciones, unas 4,3 mil millones. Esa cantidad se agotó y derivó en el diseño de IPv6, que usa 128 bits.",
+    "source": {
+      "title": "IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-014",
+    "topic": "programacion",
+    "statement": "La World Wide Web la propuso Tim Berners-Lee en CERN en 1989 para compartir documentos entre investigadores.",
+    "answer": true,
+    "explanation": "Berners-Lee combinó hipertexto, HTTP, HTML y URLs en un sistema que cualquiera podía consultar. La primera página web pública se publicó poco después, a principios de los 90.",
+    "source": {
+      "title": "World Wide Web",
+      "url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-015",
+    "topic": "programacion",
+    "statement": "La búsqueda binaria solo funciona bien sobre datos ordenados, porque divide la lista por la mitad en cada paso.",
+    "answer": true,
+    "explanation": "Si la lista no está ordenada, la mitad descartada puede contener el dato buscado y el resultado sería incorrecto. Por eso hay que ordenar antes o usar una búsqueda lineal.",
+    "source": {
+      "title": "Binary search algorithm",
+      "url": "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-016",
+    "topic": "programacion",
+    "statement": "HTML es un lenguaje de programación que el navegador ejecuta para calcular resultados y guardar datos.",
+    "answer": false,
+    "explanation": "HTML solo describe estructura y contenido; no tiene variables, bucles ni lógica de programa. Para cálculos y guardado se necesita JavaScript junto con un lenguaje o servicio del servidor.",
+    "source": {
+      "title": "HTML: HyperText Markup Language",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "publisher": "MDN Web Docs",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-017",
+    "topic": "programacion",
+    "statement": "Python fue creado por Microsoft como lenguaje de scripting para su entorno Visual Basic.",
+    "answer": false,
+    "explanation": "Python lo ideó Guido van Rossum en CWI en los años 90, antes de que Microsoft se interesara por él. Visual Basic es otro lenguaje, con otro origen y otra filosofía.",
+    "source": {
+      "title": "A Brief Timeline of Python",
+      "url": "https://gvanrossum.github.io/python-history/a-brief-timeline-of-python.html",
+      "publisher": "The History of Python (Guido van Rossum)",
+      "year": 1991
+    }
+  },
+  {
+    "id": "prog-018",
+    "topic": "programacion",
+    "statement": "JavaScript y Java son el mismo lenguaje, ya que JavaScript fue creado por Sun Microsystems.",
+    "answer": false,
+    "explanation": "Java lo creó Sun y JavaScript lo escribió Brendan Eich en Netscape; comparten nombre y algunas ideas por marketing, pero son lenguajes distintos con sintaxis y ejecutores diferentes.",
+    "source": {
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-019",
+    "topic": "programacion",
+    "statement": "El compilador GCC lo desarrolló Microsoft para compilar programas en Windows.",
+    "answer": false,
+    "explanation": "GCC es el compilador del proyecto GNU, iniciado por Richard Stallman, y está disponible en sistemas como Linux. Microsoft tiene sus propios compiladores, pero no son GCC.",
+    "source": {
+      "title": "GNU Compiler Collection",
+      "url": "https://en.wikipedia.org/wiki/GNU_Compiler_Collection",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-020",
+    "topic": "programacion",
+    "statement": "La memoria RAM conserva sus datos cuando se apaga el equipo y los recupera al encenderlo.",
+    "answer": false,
+    "explanation": "RAM es volátil y se vacía al quitar la alimentación. Lo que se restaura al encender son los archivos guardados en disco, no el contenido de la memoria de trabajo.",
+    "source": {
+      "title": "Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-021",
+    "topic": "programacion",
+    "statement": "SQL se usa sobre todo para editar y filtrar imágenes dentro de un navegador.",
+    "answer": false,
+    "explanation": "SQL es un lenguaje para consultar y modificar datos en bases de datos relacionales. Las imágenes se manejan con formatos y bibliotecas gráficas, no con consultas SQL.",
+    "source": {
+      "title": "SQL",
+      "url": "https://en.wikipedia.org/wiki/SQL",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-022",
+    "topic": "programacion",
+    "statement": "Git lo creó Google para indexar y ordenar los resultados de su buscador.",
+    "answer": false,
+    "explanation": "Git lo creó Torvalds en 2005 para el kernel de Linux. Google usa otros sistemas de indexación y su buscador no depende de Git para funcionar.",
+    "source": {
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-023",
+    "topic": "programacion",
+    "statement": "Una dirección IPv4 está formada por 128 bits, igual que las direcciones IPv6.",
+    "answer": false,
+    "explanation": "IPv4 usa 32 bits y IPv6 sí usa 128; esa diferencia es una de las razones por las que IPv6 permite muchas más direcciones.",
+    "source": {
+      "title": "IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-024",
+    "topic": "programacion",
+    "statement": "Los comentarios de un programa se ejecutan para que el intérprete sepa para qué sirvió cada línea.",
+    "answer": false,
+    "explanation": "Los comentarios se ignoran por el compilador o el intérprete y no generan código. Sirven para documentar el programa para las personas que lo leen y lo mantienen.",
+    "source": {
+      "title": "Comment (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Comment_(computer_programming)",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-025",
+    "topic": "programacion",
+    "statement": "El algoritmo de burbuja es el más eficiente para ordenar listas muy grandes.",
+    "answer": false,
+    "explanation": "Burbuja hace comparaciones repetidas y en el peor caso su coste crece con el cuadrado del tamaño de la lista. Algoritmos como merge sort o quicksort suelen ser mucho más rápidos.",
+    "source": {
+      "title": "Bubble sort",
+      "url": "https://en.wikipedia.org/wiki/Bubble_sort",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-026",
+    "topic": "programacion",
+    "statement": "JSON es un lenguaje de programación compilado que requiere un entorno de desarrollo para funcionar.",
+    "answer": false,
+    "explanation": "JSON es un formato de texto para intercambiar datos con claves y valores, parecido a objetos. Se lee con cualquier parser y no necesita compilación ni IDE.",
+    "source": {
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-027",
+    "topic": "programacion",
+    "statement": "El puerto por defecto de HTTP es el 8080, el mismo que el de HTTPS.",
+    "answer": false,
+    "explanation": "HTTP usa por defecto el 80 y HTTPS el 443. El 8080 es una alternativa común en servidores de desarrollo, pero no es el puerto estándar.",
+    "source": {
+      "title": "List of TCP and UDP port numbers",
+      "url": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-028",
+    "topic": "programacion",
+    "statement": "HTTPS solo protege los datos del formulario, no la URL ni las cabeceras de la petición.",
+    "answer": false,
+    "explanation": "El cifrado TLS cubre todo el mensaje HTTP, incluida la URL, las cabeceras y el cuerpo. Un atacante puede ver que hay una conexión y qué dominio se consulta, pero no el contenido.",
+    "source": {
+      "title": "HTTPS",
+      "url": "https://en.wikipedia.org/wiki/HTTPS",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-029",
+    "topic": "programacion",
+    "statement": "La memoria ROM es volátil y se borra automáticamente cada vez que se apaga el ordenador.",
+    "answer": false,
+    "explanation": "ROM es de lectura y no se modifica normalmente, y conserva su contenido sin energía. La RAM sí es volátil; el almacenamiento persistente va en discos o tarjetas de memoria.",
+    "source": {
+      "title": "Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-030",
+    "topic": "programacion",
+    "statement": "La búsqueda binaria sirve en listas desordenadas porque siempre divide la lista por la mitad.",
+    "answer": false,
+    "explanation": "Sin orden no se puede saber en qué mitad buscar el dato, así que el resultado puede fallar. La búsqueda binaria exige una secuencia ordenada o una estructura que permita localizar el elemento.",
+    "source": {
+      "title": "Binary search algorithm",
+      "url": "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  }
+]

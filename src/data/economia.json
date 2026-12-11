@@ -1,0 +1,197 @@
+[
+  {
+    "id": "econ-001",
+    "topic": "economia",
+    "statement": "El euro es la moneda oficial de 21 Estados miembros de la Unión Europea, aunque no de los 27, porque otros usan sus propias divisas.",
+    "answer": true,
+    "explanation": "Bulgaria ingresó en el área del euro en 2026, que explica el paso de 20 a 21. La zona del euro comparte una sola política monetaria fijada por el Banco Central Europeo y los otros seis miembros de la UE conservan su moneda.",
+    "source": {
+      "title": "What is the euro area?",
+      "url": "https://economy-finance.ec.europa.eu/euro/what-euro-area_en",
+      "publisher": "European Commission",
+      "year": 2026
+    }
+  },
+  {
+    "id": "econ-002",
+    "topic": "economia",
+    "statement": "El euro se creó el 1 de enero de 1999 como dinero contable y las monedas y billetes llegaron a circular el 1 de enero de 2002.",
+    "answer": true,
+    "explanation": "Durante los primeros tres años fue una moneda invisible, usada en contabilidad y pagos electrónicos, mientras se producían los billetes y se adaptaban los sistemas. El cambio de efectivo fue el mayor de la historia y se completó en 2002.",
+    "source": {
+      "title": "Our money",
+      "url": "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+      "publisher": "European Central Bank",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-003",
+    "topic": "economia",
+    "statement": "El Banco Mundial tiene su sede en Washington D.C., en la calle 1818 H Street NW, y no en Nueva York.",
+    "answer": true,
+    "explanation": "El Grupo Banco Mundial se instaló allí tras su creación en 1944 y cuenta con oficinas en más de 120 países. Su sede central aloja la dirección y las instituciones del Grupo.",
+    "source": {
+      "title": "United States | World Bank Group",
+      "url": "https://www.worldbank.org/ext/en/country/unitedstates",
+      "publisher": "World Bank Group",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-004",
+    "topic": "economia",
+    "statement": "El índice de Gini varía de 0 a 1, donde 0 indica igualdad perfecta y 1 desigualdad perfecta.",
+    "answer": true,
+    "explanation": "Se calcula a partir de la curva de Lorenz y mide cuánto se aparta la distribución de una igualitaria. Un valor de 1 significa que una sola persona recibiría toda la renta o consumo y los demás nada.",
+    "source": {
+      "title": "Measuring inequality: what is the Gini coefficient?",
+      "url": "https://ourworldindata.org/what-is-the-gini-coefficient",
+      "publisher": "Our World in Data",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-005",
+    "topic": "economia",
+    "statement": "El 15 de agosto de 1971, Nixon suspendió la convertibilidad del dólar a oro y puso fin al sistema de tipos de cambio fijos de Bretton Woods.",
+    "answer": true,
+    "explanation": "Ese movimiento, conocido como shock de Nixon, rompió el compromiso de cambiar dólares por oro a 35 dólares la onza. El sistema ya estaba desestabilizado y colapsó poco después, dentro de los setenta.",
+    "source": {
+      "title": "Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls",
+      "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+      "publisher": "Federal Reserve History",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-006",
+    "topic": "economia",
+    "statement": "El Bitcoin tiene un límite de emisión fijo en 21 millones de monedas, con reducciones a la mitad cada 210.000 bloques.",
+    "answer": true,
+    "explanation": "La emisión empieza con 50 BTC por bloque y se corta a la mitad cada 210.000 bloques, aproximadamente cada cuatro años, hasta llegar a cero hacia 2140. Ese tope está en el código y lo validan todos los nodos.",
+    "source": {
+      "title": "FAQ - Bitcoin",
+      "url": "https://bitcoin.org/en/faq",
+      "publisher": "Bitcoin.org",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-007",
+    "topic": "economia",
+    "statement": "El IPC mide el cambio medio de precios de una cesta de bienes y servicios consumidos por los hogares urbanos.",
+    "answer": true,
+    "explanation": "La cesta se elabora con datos de gasto familiar y pesa cada producto según lo que la gente compra de verdad. El índice sirve para medir la inflación vivida por los consumidores y se usa para indexar pensiones y ajustar salarios.",
+    "source": {
+      "title": "Consumer Price Index Frequently Asked Questions",
+      "url": "https://stats.bls.gov/cpi/questions-and-answers.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-008",
+    "topic": "economia",
+    "statement": "El euro es la moneda oficial de los 27 Estados miembros de la Unión Europea.",
+    "answer": false,
+    "explanation": "Falso: solo 21 miembros usan el euro; los otros seis conservan sus divisas, con Dinamarca como caso de derogación. La zona del euro es un subconjunto de la UE, no equivalente a toda ella.",
+    "source": {
+      "title": "What is the euro area?",
+      "url": "https://economy-finance.ec.europa.eu/euro/what-euro-area_en",
+      "publisher": "European Commission",
+      "year": 2026
+    }
+  },
+  {
+    "id": "econ-009",
+    "topic": "economia",
+    "statement": "El Banco Mundial tiene su sede en Nueva York, junto a la ONU.",
+    "answer": false,
+    "explanation": "Falso: su sede central está en Washington D.C., en 1818 H Street NW. Nueva York es sede de la ONU, no del Banco Mundial, que se creó en Bretton Woods en 1944.",
+    "source": {
+      "title": "United States | World Bank Group",
+      "url": "https://www.worldbank.org/ext/en/country/unitedstates",
+      "publisher": "World Bank Group",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-010",
+    "topic": "economia",
+    "statement": "Un índice de Gini de 1 significa igualdad perfecta y un valor de 0 desigualdad total.",
+    "answer": false,
+    "explanation": "Está invertido: el 0 es igualdad perfecta, cuando todos tienen el mismo ingreso, y el 1 es desigualdad perfecta, cuando una sola persona recibe todo. Los valores intermedios expresan cuánto se aparta la distribución de la igualdad.",
+    "source": {
+      "title": "Measuring inequality: what is the Gini coefficient?",
+      "url": "https://ourworldindata.org/what-is-the-gini-coefficient",
+      "publisher": "Our World in Data",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-011",
+    "topic": "economia",
+    "statement": "Los billetes y monedas en euro empezaron a circular el 1 de enero de 1999, el mismo día que se creó la moneda.",
+    "answer": false,
+    "explanation": "Falso: en 1999 el euro fue solo dinero contable y electrónico; los billetes y monedas se introdujeron el 1 de enero de 2002 en doce países. El euro se convirtió en única moneda circulante en marzo de 2002.",
+    "source": {
+      "title": "Our money",
+      "url": "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+      "publisher": "European Central Bank",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-012",
+    "topic": "economia",
+    "statement": "La crisis financiera de 2008 se explica sobre todo por la quiebra de Bear Stearns, que fue la única causa del estallido.",
+    "answer": false,
+    "explanation": "Falso: Bear Stearns fue rescatado en marzo de 2008 para evitar su quiebra y la crisis se profundizó con la quiebra de Lehman en septiembre. La comisión financiera atribuye el desastre a la combinación de sobreendeudamiento, financiación a corto plazo y falta de supervisión.",
+    "source": {
+      "title": "September 2008: The Bankruptcy of Lehman",
+      "url": "https://fcic-static.law.stanford.edu/cdn_media/fcic-reports/fcic_final_report_chapter18.pdf",
+      "publisher": "Financial Crisis Inquiry Commission",
+      "year": 2011
+    }
+  },
+  {
+    "id": "econ-013",
+    "topic": "economia",
+    "statement": "Un saldo comercial favorable significa que un país importa más de lo que exporta.",
+    "answer": false,
+    "explanation": "Es al revés: un superávit o saldo favorable existe cuando las exportaciones superan a las importaciones; si las importaciones son mayores hay déficit. Favorable es una convención económica, no una garantía de que sea bueno.",
+    "source": {
+      "title": "Trade surplus",
+      "url": "https://www.britannica.com/topic/trade-surplus",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-014",
+    "topic": "economia",
+    "statement": "La inflación se mide exclusivamente con el Índice de Precios de Producción, que sigue los precios de los productores.",
+    "answer": false,
+    "explanation": "Falso: el indicador habitual para la inflación de los hogares es el IPC, que sigue una cesta de consumidor; el IPP mide precios en la salida de los productores y es una medida distinta, útil pero no la misma.",
+    "source": {
+      "title": "Consumer Price Index: Concepts",
+      "url": "https://www.bls.gov/opub/hom/cpi/concepts.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-015",
+    "topic": "economia",
+    "statement": "Noruega es un Estado miembro de la Unión Europea y usa el euro como moneda oficial.",
+    "answer": false,
+    "explanation": "Falso: Noruega no es miembro de la UE y no usa el euro; participa en el mercado interior único mediante el Espacio Económico Europeo con Islandia y Liechtenstein. El EEE excluye explícitamente la unión económica y monetaria.",
+    "source": {
+      "title": "EU relations with the European Economic Area",
+      "url": "https://www.consilium.europa.eu/en/policies/eu-eea-relations/",
+      "publisher": "Council of the EU",
+      "year": 2026
+    }
+  }
+]

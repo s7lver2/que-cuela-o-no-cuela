@@ -1,0 +1,197 @@
+[
+  {
+    "id": "actual-001",
+    "topic": "actualidad",
+    "statement": "La Estación Espacial Internacional ha tenido una presencia humana continua desde el 2 de noviembre de 2000, con la tripulación de la Expedición 1.",
+    "answer": true,
+    "explanation": "Ese día llegaron Shepherd, Gidzenko y Krikalev y desde entonces alguien ha estado siempre a bordo, salvo breves transiciones entre cuadrillas. La estación sigue operando como laboratorio orbital.",
+    "source": {
+      "title": "International Space Station",
+      "url": "https://www.nasa.gov/reference/international-space-station",
+      "publisher": "NASA",
+      "year": 2025
+    }
+  },
+  {
+    "id": "actual-002",
+    "topic": "actualidad",
+    "statement": "La primera web de la historia, info.cern.ch, se puso en línea en 1991 y alojaba la explicación del proyecto del World Wide Web.",
+    "answer": true,
+    "explanation": "Estaba alojada en un ordenador NeXT de Tim Berners-Lee en el CERN y su primera dirección era info.cern.ch/hypertext/WWW/TheProject.html. El propio CERN conserva una versión restaurada de esa página.",
+    "source": {
+      "title": "A short history of the Web",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web",
+      "publisher": "CERN",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-003",
+    "topic": "actualidad",
+    "statement": "El Rubik's Cube lo creó Ernő Rubik en 1974 como modelo para enseñar geometría y tiene más de 43 quintillones de combinaciones posibles.",
+    "answer": true,
+    "explanation": "Rubik tardó un mes en resolver su prototipo y el número de estados es 43.252.003.274.489.856.000. Se demostró en 2010 que cualquier configuración se puede resolver con como máximo 20 movimientos.",
+    "source": {
+      "title": "And it keeps on turning",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2024/11/and-it-keeps-on-turning.html",
+      "publisher": "ETH Zurich",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-004",
+    "topic": "actualidad",
+    "statement": "La Gran Muralla China no es visible a simple vista desde el espacio, ni siquiera desde la órbita baja, pese a su enorme longitud.",
+    "answer": true,
+    "explanation": "Es un mito extendido: la muralla es estrecha y su color se parece al terreno, así que el ojo humano no la resuelve y los astronautas no la ven. Las imágenes que se muestran se hacen con teleobjetivos, no a simple vista.",
+    "source": {
+      "title": "FAQ - Gateway to Astronaut Photography",
+      "url": "https://eol.jsc.nasa.gov/faq",
+      "publisher": "NASA Earth Observatory / Johnson Space Center",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-005",
+    "topic": "actualidad",
+    "statement": "El unicornio es el animal nacional de Escocia y, en la mitología celta, símbolo de pureza y fuerza.",
+    "answer": true,
+    "explanation": "VisitScotland lo presenta como el animal nacional del país: la criatura mítica simboliza pureza y fuerza en la mitología celta. Escocia lo ha convertido en un emblema reconocible, con su propio Día Nacional del Unicornio en abril.",
+    "source": {
+      "title": "The Unicorn, Scotland's National Animal",
+      "url": "https://www.scotland.org/inspiration/what-is-the-national-animal-of-scotland",
+      "publisher": "VisitScotland",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-006",
+    "topic": "actualidad",
+    "statement": "El sudoku nació como puzle estadounidense llamado Number Place en 1979 y Nikoli lo introdujo en Japón en 1984 con el nombre sudoku.",
+    "answer": true,
+    "explanation": "Howard Garns lo publicó anónimamente en una revista de rompecabezas de Nueva York; Nikoli lo adoptó y lo popularizó en Japón, donde suji significa número y dokoku único. El éxito mundial llegó después, con los periódicos a partir de 2004.",
+    "source": {
+      "title": "Sudoku",
+      "url": "https://www.nikoli.co.jp/en/puzzles/sudoku",
+      "publisher": "Nikoli",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-007",
+    "topic": "actualidad",
+    "statement": "El Nobel de Fisiología o Medicina de 2024 fue para Victor Ambros y Gary Ruvkun por descubrir el microARN y su papel en la regulación de la expresión génica.",
+    "answer": true,
+    "explanation": "Sus trabajos de 1993 en el gusano C. elegans mostraron que un ARN corto no codificaba proteína y regulaba otros genes. Ese mecanismo resulta ser antiguo y está presente en muchos animales; el premio se repartió en dos mitades.",
+    "source": {
+      "title": "The Nobel Prize in Physiology or Medicine 2024",
+      "url": "https://www.nobelprize.org/prizes/medicine/2024/summary",
+      "publisher": "Nobel Prize Outreach",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-008",
+    "topic": "actualidad",
+    "statement": "Doce personas han pisado la Luna, todas astronautas de las misiones Apolo entre 1969 y 1972, y otras 24 lo hicieron en la era Apolo.",
+    "answer": true,
+    "explanation": "Los doce fueron todos estadounidenses y lo hicieron en seis misiones de alunizaje; el último fue Cernan y Schmitt en Apolo 17. En total, 24 personas viajaron a la Luna en la era Apolo, pero solo doce descendieron a su superficie.",
+    "source": {
+      "title": "Moonwalkers",
+      "url": "https://science.nasa.gov/moon/moon-walkers/",
+      "publisher": "NASA Science",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-009",
+    "topic": "actualidad",
+    "statement": "La Estación Espacial Internacional lleva habitada de forma continua desde 1998, cuando se inició su montaje.",
+    "answer": false,
+    "explanation": "Falso: la estación se empezó a ensamblar en 1998, pero la presencia humana continua comenzó el 2 de noviembre de 2000 con la Expedición 1. Antes de eso hubo módulos y visitas, pero no una tripulación permanente.",
+    "source": {
+      "title": "International Space Station",
+      "url": "https://www.nasa.gov/reference/international-space-station",
+      "publisher": "NASA",
+      "year": 2025
+    }
+  },
+  {
+    "id": "actual-010",
+    "topic": "actualidad",
+    "statement": "La Gran Muralla China es el único edificio humano que se puede ver a simple vista desde la Luna.",
+    "answer": false,
+    "explanation": "Es un mito doble: desde la Luna no se distingue ninguna estructura artificial a simple vista y, en órbita baja, la muralla tampoco se ve con el ojo desnudo por su estrechura y su color. Se muestran fotos hechas con teleobjetivo.",
+    "source": {
+      "title": "No, You Can't See the Great Wall of China from Space",
+      "url": "https://www.scientificamerican.com/article/no-you-cant-see-the-great-wall-of-china-from-space",
+      "publisher": "Scientific American",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-011",
+    "topic": "actualidad",
+    "statement": "El sudoku fue inventado en Japón en los años setenta y se llamaba así desde su primera aparición.",
+    "answer": false,
+    "explanation": "Falso: el origen es estadounidense, con Number Place publicado en 1979; Nikoli lo introdujo en 1984 y acuñó el nombre sudoku (suji número, dokoku único). Japón fue el lugar donde se hizo popular, no donde nació.",
+    "source": {
+      "title": "Sudoku",
+      "url": "https://www.britannica.com/topic/Sudoku",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2026
+    }
+  },
+  {
+    "id": "actual-012",
+    "topic": "actualidad",
+    "statement": "Tim Berners-Lee inventó la web en MIT en 1993 y la publicó sin restricciones para todo el mundo.",
+    "answer": false,
+    "explanation": "Falso: lo propuso en marzo de 1989 mientras trabajaba en el CERN y el software se hizo público en 1991 y se puso en dominio público en abril de 1993. MIT fue sede de uno de los primeros servidores, no del invento.",
+    "source": {
+      "title": "A short history of the Web",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web",
+      "publisher": "CERN",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-013",
+    "topic": "actualidad",
+    "statement": "Solo seis personas han caminado sobre la Luna y el resto de los viajes se limitaron a órbita.",
+    "answer": false,
+    "explanation": "Falso: doce astronautas de seis misiones Apolo caminaron sobre la Luna entre 1969 y 1972; otros viajaron sin alunizar, de modo que 24 personas viajaron a la Luna en la era Apolo y solo doce pisaron su superficie.",
+    "source": {
+      "title": "Moonwalkers",
+      "url": "https://science.nasa.gov/moon/moon-walkers/",
+      "publisher": "NASA Science",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-014",
+    "topic": "actualidad",
+    "statement": "El Nobel de Fisiología o Medicina de 2024 reconoció el desarrollo de la edición de genes con CRISPR.",
+    "answer": false,
+    "explanation": "Falso: el Nobel de 2024 fue por el microARN, a Ambros y Ruvkun. El premio por CRISPR se dio en 2020, a Jennifer Doudna y Emmanuelle Charpentier por la herramienta de edición de genoma.",
+    "source": {
+      "title": "The Nobel Prize in Physiology or Medicine 2024",
+      "url": "https://www.nobelprize.org/prizes/medicine/2024/summary",
+      "publisher": "Nobel Prize Outreach",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-015",
+    "topic": "actualidad",
+    "statement": "Las Naciones Unidas están formadas por 195 Estados miembros.",
+    "answer": false,
+    "explanation": "Falso: la ONU tiene 193 Estados miembros desde la admisión de Sudán del Sur en 2011. Las otras dos entidades que suelen contarse son observadores, no miembros con voto en la Asamblea.",
+    "source": {
+      "title": "About Us",
+      "url": "https://www.un.org/en/about-us",
+      "publisher": "United Nations",
+      "year": 2026
+    }
+  }
+]

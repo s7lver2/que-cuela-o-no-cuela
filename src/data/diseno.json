@@ -1,0 +1,197 @@
+[
+  {
+    "id": "dis-001",
+    "topic": "diseno",
+    "statement": "En WCAG 2.2, el texto normal necesita un contraste mínimo de 4.5:1, mientras que el texto grande alcanza con 3:1.",
+    "answer": true,
+    "explanation": "El nivel AA exige 4.5:1 para texto normal y 3:1 para texto grande, definido como al menos 18 pt o 14 pt en negrita. El nivel AAA sube a 7:1 y 4.5:1, pero no es el requisito habitual.",
+    "source": {
+      "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+      "publisher": "W3C Web Accessibility Initiative",
+      "year": 2023
+    }
+  },
+  {
+    "id": "dis-002",
+    "topic": "diseno",
+    "statement": "El retina humano contiene unos 6 millones de conos y entre 100 y 120 millones de bastones, y los conos se dividen en tres tipos.",
+    "answer": true,
+    "explanation": "Los tres tipos de conos (cortos, medios y largos ondas) permiten la visión tricromática; los bastones, mucho más numerosos, sirven sobre todo con poca luz. La proporción es de aproximadamente un cono por cada veinte bastones.",
+    "source": {
+      "title": "Physiology, Eye - StatPearls - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470322",
+      "publisher": "NCBI Bookshelf / StatPearls (NIH)",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-003",
+    "topic": "diseno",
+    "statement": "La daltonismo rojo-verde afecta a aproximadamente 1 de cada 12 hombres y 1 de cada 200 mujeres en poblaciones de ascendencia europea del norte.",
+    "answer": true,
+    "explanation": "Los genes de los conos rojo y verde están en el cromosoma X: los hombres tienen uno solo y las mujeres dos, que suelen bastar para compensar. Por eso es mucho más frecuente en hombres.",
+    "source": {
+      "title": "Color vision deficiency - MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/",
+      "publisher": "MedlinePlus (NIH)",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-004",
+    "topic": "diseno",
+    "statement": "Helvetica fue dibujada por Max Miedinger para la Haas Type Foundry y se lanzó en 1957 originalmente como Neue Haas Grotesk.",
+    "answer": true,
+    "explanation": "Miedinger trabajaba bajo la dirección de Eduard Hoffmann en la fundaria suiza de Haas. El nombre Helvetica, de Helvetia (latín por Suiza), se adoptó después cuando Stempel y Linotype lo comercializaron internacionalmente.",
+    "source": {
+      "title": "Helvetica",
+      "url": "https://en.wikipedia.org/wiki/Helvetica",
+      "publisher": "Wikipedia",
+      "year": 2025
+    }
+  },
+  {
+    "id": "dis-005",
+    "topic": "diseno",
+    "statement": "La expresión sans-serif proviene del francés sans, que significa sin, y describe tipografías sin las serifas, esos remates en los extremos de los trazos.",
+    "answer": true,
+    "explanation": "Los serifados llevan esos remates decorativos; los sans serif no los tienen y suelen mostrar trazos de grosor más uniforme. El término se empezó a usar en la imprenta a comienzos del siglo XIX.",
+    "source": {
+      "title": "Sans serif - Fonts Knowledge",
+      "url": "https://fonts.google.com/knowledge/glossary/sans_serif",
+      "publisher": "Google Fonts",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-006",
+    "topic": "diseno",
+    "statement": "Las columnas del Partenón tienen un leve abombamiento convexo que se estrecha hacia arriba, un recurso conocido como entasis.",
+    "answer": true,
+    "explanation": "Esa curvatura suave compensa la ilusión óptica de que una columna recta y estrechada se ve hueca o débil. También el edificio curva la base y engrosa las cuatro columnas de las esquinas, así que la rectitud es una apariencia calculada.",
+    "source": {
+      "title": "Parthenon - Architecture and sculpture",
+      "url": "https://www.britannica.com/topic/Parthenon/Architecture-and-sculpture",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2026
+    }
+  },
+  {
+    "id": "dis-007",
+    "topic": "diseno",
+    "statement": "El color del año de Pantone para 2024 fue Peach Fuzz, el PANTONE 13-1023, un tono pechuga sedoso.",
+    "answer": true,
+    "explanation": "Pantone lo anunció a finales de 2023 y lo describió como un color que invita a cuidarse y a los demás. Para 2025 eligió Mocha Mousse, un marrón cálido, de modo que Peach Fuzz ya no es el color vigente.",
+    "source": {
+      "title": "PANTONE 13-1023 Peach Fuzz - Pantone Color of the Year 2024",
+      "url": "https://www.pantone.com/na/en-us/color-of-the-year/2024",
+      "publisher": "Pantone",
+      "year": 2023
+    }
+  },
+  {
+    "id": "dis-008",
+    "topic": "diseno",
+    "statement": "En el modelo aditivo RGB, los colores primarios de la luz son rojo, amarillo y azul.",
+    "answer": false,
+    "explanation": "Es falso: en la mezcla aditiva de luz los primarios son rojo, verde y azul (RGB). El amarillo es un secundario que se obtiene mezclando rojo y verde a igualdad.",
+    "source": {
+      "title": "RGB color model",
+      "url": "https://www.britannica.com/science/RGB-color-model",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-009",
+    "topic": "diseno",
+    "statement": "El nivel AAA de WCAG exige 4.5:1 de contraste para todo texto y es el nivel que la mayoría de las webs debe cumplir obligatoriamente.",
+    "answer": false,
+    "explanation": "Falso: el 4.5:1 corresponde al nivel AA, que es el umbral habitual; AAA pide 7:1 para texto normal y 4.5:1 para texto grande. Además AAA no es un requisito legal general, sino un nivel más exigente y opcional.",
+    "source": {
+      "title": "Understanding Success Criterion 1.4.6: Contrast (Enhanced)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced",
+      "publisher": "W3C Web Accessibility Initiative",
+      "year": 2023
+    }
+  },
+  {
+    "id": "dis-010",
+    "topic": "diseno",
+    "statement": "El kerning ajusta el espacio entre todas las letras de un párrafo, mientras que el tracking corrige la separación de dos letras concretas.",
+    "answer": false,
+    "explanation": "Están invertidos: el kerning es el ajuste fino entre dos caracteres específicos y el tracking reparte un mismo espacio de forma uniforme en una palabra, una línea o un párrafo.",
+    "source": {
+      "title": "Kerning, Tracking, Leading & Spacing in Typography: What's the Difference?",
+      "url": "https://typetype.org/blog/kerning-tracking-leading-and-spacing-in-typography/",
+      "publisher": "TypeType",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-011",
+    "topic": "diseno",
+    "statement": "La mayoría de las personas con daltonismo rojo-verde perciben el mundo en negro y blanco y no distinguen ningún color.",
+    "answer": false,
+    "explanation": "Es un mito: casi todos con daltonismo ven color, pero confunden matices de rojo, verde, naranja o marrón. Solo la acromatopsia completa, muy rara, produce una visión esencialmente en grises.",
+    "source": {
+      "title": "What Is Color Blindness?",
+      "url": "https://colorblind.org/guides/what-is-color-blindness",
+      "publisher": "Color Blind Collective",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-012",
+    "topic": "diseno",
+    "statement": "El color del año de Pantone para 2025 fue Peach Fuzz, el mismo tono que se eligió para 2024.",
+    "answer": false,
+    "explanation": "Falso: Peach Fuzz fue el color de 2024; para 2025 Pantone eligió Mocha Mousse (PANTONE 17-1230), un marrón cálido que supone un cambio de familia cromática.",
+    "source": {
+      "title": "Pantone Color of the Year 2025",
+      "url": "https://www.pantone.com/eu/en/color-of-the-year/2025",
+      "publisher": "Pantone",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-013",
+    "topic": "diseno",
+    "statement": "Las tipografías sans serif se llaman así porque llevan serifas pequeñas y las serifadas son justo las que no las tienen.",
+    "answer": false,
+    "explanation": "Está al revés: sans serif significa sin serifas y no tiene esos remates; las tipografías serifadas los sí poseen en los extremos de los trazos. El nombre viene del francés sans, sin.",
+    "source": {
+      "title": "Focus: Sans Serif Typefaces",
+      "url": "https://openlab.citytech.cuny.edu/clarkeadv1227/type-history/focus-sans-serif-typefaces",
+      "publisher": "City Tech OpenLab (CUNY)",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-014",
+    "topic": "diseno",
+    "statement": "La paleta de 216 colores web-safe sigue siendo la recomendación para diseñar webs hoy, porque garantiza el mismo color en cualquier monitor.",
+    "answer": false,
+    "explanation": "Es falso: la paleta nació para monitores de 256 colores y hoy es un artefacto histórico; las pantallas modernas muestran millones de colores y cualquier color se reproduce correctamente. Usarla solo limita la creatividad sin ventaja.",
+    "source": {
+      "title": "Web colors",
+      "url": "https://en.wikipedia.org/wiki/Web-safe_colors",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-015",
+    "topic": "diseno",
+    "statement": "Helvetica fue diseñada por Paul Renner, el mismo diseñador de Futura, y se publicó en 1957.",
+    "answer": false,
+    "explanation": "Falso: Helvetica es de Max Miedinger para la Haas Type Foundry; Paul Renner fue el autor de Futura, una fuente anterior que influyó en la estética de los años veinte y treinta.",
+    "source": {
+      "title": "Helvetica",
+      "url": "https://en.wikipedia.org/wiki/Helvetica",
+      "publisher": "Wikipedia",
+      "year": 2025
+    }
+  }
+]

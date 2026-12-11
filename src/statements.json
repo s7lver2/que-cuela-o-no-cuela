@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "prog-001",
+    "topic": "programacion",
+    "statement": "HTML es un lenguaje de marcado que usa etiquetas para describir la estructura de una página web y no un lenguaje de programación.",
+    "answer": true,
+    "explanation": "HTML define encabezados, párrafos, enlaces e imágenes mediante etiquetas; la lógica ejecutable la aporta JavaScript y el diseño CSS. Por eso HTML no calcula nada por sí solo.",
+    "source": {
+      "title": "HTML: HyperText Markup Language",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "publisher": "MDN Web Docs",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-002",
+    "topic": "programacion",
+    "statement": "CSS fue propuesto por Håkon Wium Lie en 1994 para separar la presentación del contenido de las páginas web.",
+    "answer": true,
+    "explanation": "Wium Lie lo presentó en CERN en octubre de 1994; la W3C publicó CSS1 en 1996. La idea era aplicar el estilo sobre el HTML sin mezclarlo con la estructura del documento.",
+    "source": {
+      "title": "A brief history of CSS until 2016",
+      "url": "https://www.w3.org/Style/CSS20/history.html",
+      "publisher": "W3C",
+      "year": 1994
+    }
+  },
+  {
+    "id": "prog-003",
+    "topic": "programacion",
+    "statement": "Python lo creó Guido van Rossum en CWI y su versión 0.9.0 se publicó en febrero de 1991.",
+    "answer": true,
+    "explanation": "Van Rossum empezó el lenguaje en las vacaciones de 1989 y lo difundió por Usenet el 20 de febrero de 1991. Su nombre viene del grupo de comedia británica, no de la serpiente.",
+    "source": {
+      "title": "A Brief Timeline of Python",
+      "url": "https://gvanrossum.github.io/python-history/a-brief-timeline-of-python.html",
+      "publisher": "The History of Python (Guido van Rossum)",
+      "year": 1991
+    }
+  },
+  {
+    "id": "prog-004",
+    "topic": "programacion",
+    "statement": "JavaScript fue prototipado por Brendan Eich en Netscape en unos diez días durante mayo de 1995.",
+    "answer": true,
+    "explanation": "Eich lo escribía para añadir interactividad a las páginas y presentarlo como un lenguaje ligero complementario de Java. El nombre se eligió por marketing, no por una relación técnica.",
+    "source": {
+      "title": "New JavaScript Engine Module Owner",
+      "url": "https://brendaneich.com/2011/06/new-javascript-engine-module-owner",
+      "publisher": "Brendan Eich",
+      "year": 1995
+    }
+  },
+  {
+    "id": "prog-005",
+    "topic": "programacion",
+    "statement": "C lo diseñó Dennis Ritchie en Bell Labs entre 1969 y 1973 como lenguaje para escribir el sistema operativo Unix.",
+    "answer": true,
+    "explanation": "Ritchie partió del lenguaje B de Ken Thompson y añadió tipos y estructuras de datos. Esa portabilidad ayudó a que Unix se adaptara a varios equipos.",
+    "source": {
+      "title": "The Development of the C Language",
+      "url": "https://www.bell-labs.com/usr/dmr/www/chist.html",
+      "publisher": "Bell Labs",
+      "year": 1993
+    }
+  },
+  {
+    "id": "prog-006",
+    "topic": "programacion",
+    "statement": "Las notas de Ada Lovelace de 1843 incluyen un algoritmo para calcular los números de Bernoulli, considerado el primer programa de computador.",
+    "answer": true,
+    "explanation": "Lovelace amplió la traducción de un texto de Menabrea sobre el Analítico de Babbage. Su Nota G describe los pasos para calcular esos números aunque la máquina nunca se construyera.",
+    "source": {
+      "title": "Ada Lovelace",
+      "url": "https://www.computerhistory.org/babbage/adalovelace",
+      "publisher": "Computer History Museum",
+      "year": 1843
+    }
+  },
+  {
+    "id": "prog-007",
+    "topic": "programacion",
+    "statement": "El código de estado HTTP 404 indica que el servidor no encontró el recurso solicitado, no necesariamente que la página se haya borrado.",
+    "answer": true,
+    "explanation": "El servidor pudo responder 404 por una URL mal escrita, un archivo movido sin redirección o un recurso inexistente. El código no distingue entre esos casos ni si la desaparición es temporal.",
+    "source": {
+      "title": "404 Not Found",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404",
+      "publisher": "MDN Web Docs",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-008",
+    "topic": "programacion",
+    "statement": "HTTPS es HTTP transmitido sobre una conexión cifrada con TLS, no un protocolo completamente distinto.",
+    "answer": true,
+    "explanation": "El cifrado cubre todo el mensaje, incluidas las cabeceras y los datos del cuerpo, y también autentica el servidor con un certificado. HTTP sin TLS viaja en texto claro.",
+    "source": {
+      "title": "HTTPS",
+      "url": "https://en.wikipedia.org/wiki/HTTPS",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-009",
+    "topic": "programacion",
+    "statement": "JPEG usa compresión con pérdida, por lo que guardar y volver a guardar una imagen puede degradarla.",
+    "answer": true,
+    "explanation": "Cada compresión JPEG descarta información visual que el ojo humano percibirá con menos intensidad. PNG, en cambio, es sin pérdida y suele ser más pesado para fotografías.",
+    "source": {
+      "title": "JPEG",
+      "url": "https://en.wikipedia.org/wiki/JPEG",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-010",
+    "topic": "programacion",
+    "statement": "La memoria RAM es volátil: si se apaga el equipo, se pierde el contenido que guardaba.",
+    "answer": true,
+    "explanation": "RAM almacena datos y programas en ejecución con electricidad, no de forma permanente. Por eso el disco o el SSD conservan los archivos al apagar y la RAM se vacía.",
+    "source": {
+      "title": "Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-011",
+    "topic": "programacion",
+    "statement": "Un compilador traduce el código fuente a otro formato, como código de máquina, antes de que el programa se ejecute.",
+    "answer": true,
+    "explanation": "Ese paso permite detectar errores y generar un ejecutable independiente del lenguaje de origen. Un intérprete, en cambio, ejecuta las instrucciones más o menos directamente.",
+    "source": {
+      "title": "Compiler",
+      "url": "https://en.wikipedia.org/wiki/Compiler",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-012",
+    "topic": "programacion",
+    "statement": "Git lo creó Linus Torvalds en 2005 para control de versiones del kernel de Linux.",
+    "answer": true,
+    "explanation": "Torvalds necesitaba un sistema rápido y distribuido para el desarrollo del kernel. Git permite trabajar en ramas y fusionar cambios sin un servidor central obligatorio.",
+    "source": {
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-013",
+    "topic": "programacion",
+    "statement": "Una dirección IPv4 tiene 32 bits, lo que ofrece unas 4.300 millones de combinaciones posibles.",
+    "answer": true,
+    "explanation": "Con 32 bits hay 2 elevado a 32 direcciones, unas 4,3 mil millones. Esa cantidad se agotó y derivó en el diseño de IPv6, que usa 128 bits.",
+    "source": {
+      "title": "IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-014",
+    "topic": "programacion",
+    "statement": "La World Wide Web la propuso Tim Berners-Lee en CERN en 1989 para compartir documentos entre investigadores.",
+    "answer": true,
+    "explanation": "Berners-Lee combinó hipertexto, HTTP, HTML y URLs en un sistema que cualquiera podía consultar. La primera página web pública se publicó poco después, a principios de los 90.",
+    "source": {
+      "title": "World Wide Web",
+      "url": "https://en.wikipedia.org/wiki/World_Wide_Web",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-015",
+    "topic": "programacion",
+    "statement": "La búsqueda binaria solo funciona bien sobre datos ordenados, porque divide la lista por la mitad en cada paso.",
+    "answer": true,
+    "explanation": "Si la lista no está ordenada, la mitad descartada puede contener el dato buscado y el resultado sería incorrecto. Por eso hay que ordenar antes o usar una búsqueda lineal.",
+    "source": {
+      "title": "Binary search algorithm",
+      "url": "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-016",
+    "topic": "programacion",
+    "statement": "HTML es un lenguaje de programación que el navegador ejecuta para calcular resultados y guardar datos.",
+    "answer": false,
+    "explanation": "HTML solo describe estructura y contenido; no tiene variables, bucles ni lógica de programa. Para cálculos y guardado se necesita JavaScript junto con un lenguaje o servicio del servidor.",
+    "source": {
+      "title": "HTML: HyperText Markup Language",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "publisher": "MDN Web Docs",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-017",
+    "topic": "programacion",
+    "statement": "Python fue creado por Microsoft como lenguaje de scripting para su entorno Visual Basic.",
+    "answer": false,
+    "explanation": "Python lo ideó Guido van Rossum en CWI en los años 90, antes de que Microsoft se interesara por él. Visual Basic es otro lenguaje, con otro origen y otra filosofía.",
+    "source": {
+      "title": "A Brief Timeline of Python",
+      "url": "https://gvanrossum.github.io/python-history/a-brief-timeline-of-python.html",
+      "publisher": "The History of Python (Guido van Rossum)",
+      "year": 1991
+    }
+  },
+  {
+    "id": "prog-018",
+    "topic": "programacion",
+    "statement": "JavaScript y Java son el mismo lenguaje, ya que JavaScript fue creado por Sun Microsystems.",
+    "answer": false,
+    "explanation": "Java lo creó Sun y JavaScript lo escribió Brendan Eich en Netscape; comparten nombre y algunas ideas por marketing, pero son lenguajes distintos con sintaxis y ejecutores diferentes.",
+    "source": {
+      "title": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-019",
+    "topic": "programacion",
+    "statement": "El compilador GCC lo desarrolló Microsoft para compilar programas en Windows.",
+    "answer": false,
+    "explanation": "GCC es el compilador del proyecto GNU, iniciado por Richard Stallman, y está disponible en sistemas como Linux. Microsoft tiene sus propios compiladores, pero no son GCC.",
+    "source": {
+      "title": "GNU Compiler Collection",
+      "url": "https://en.wikipedia.org/wiki/GNU_Compiler_Collection",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-020",
+    "topic": "programacion",
+    "statement": "La memoria RAM conserva sus datos cuando se apaga el equipo y los recupera al encenderlo.",
+    "answer": false,
+    "explanation": "RAM es volátil y se vacía al quitar la alimentación. Lo que se restaura al encender son los archivos guardados en disco, no el contenido de la memoria de trabajo.",
+    "source": {
+      "title": "Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-021",
+    "topic": "programacion",
+    "statement": "SQL se usa sobre todo para editar y filtrar imágenes dentro de un navegador.",
+    "answer": false,
+    "explanation": "SQL es un lenguaje para consultar y modificar datos en bases de datos relacionales. Las imágenes se manejan con formatos y bibliotecas gráficas, no con consultas SQL.",
+    "source": {
+      "title": "SQL",
+      "url": "https://en.wikipedia.org/wiki/SQL",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-022",
+    "topic": "programacion",
+    "statement": "Git lo creó Google para indexar y ordenar los resultados de su buscador.",
+    "answer": false,
+    "explanation": "Git lo creó Torvalds en 2005 para el kernel de Linux. Google usa otros sistemas de indexación y su buscador no depende de Git para funcionar.",
+    "source": {
+      "title": "Git",
+      "url": "https://en.wikipedia.org/wiki/Git",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-023",
+    "topic": "programacion",
+    "statement": "Una dirección IPv4 está formada por 128 bits, igual que las direcciones IPv6.",
+    "answer": false,
+    "explanation": "IPv4 usa 32 bits y IPv6 sí usa 128; esa diferencia es una de las razones por las que IPv6 permite muchas más direcciones.",
+    "source": {
+      "title": "IPv4",
+      "url": "https://en.wikipedia.org/wiki/IPv4",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-024",
+    "topic": "programacion",
+    "statement": "Los comentarios de un programa se ejecutan para que el intérprete sepa para qué sirvió cada línea.",
+    "answer": false,
+    "explanation": "Los comentarios se ignoran por el compilador o el intérprete y no generan código. Sirven para documentar el programa para las personas que lo leen y lo mantienen.",
+    "source": {
+      "title": "Comment (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Comment_(computer_programming)",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-025",
+    "topic": "programacion",
+    "statement": "El algoritmo de burbuja es el más eficiente para ordenar listas muy grandes.",
+    "answer": false,
+    "explanation": "Burbuja hace comparaciones repetidas y en el peor caso su coste crece con el cuadrado del tamaño de la lista. Algoritmos como merge sort o quicksort suelen ser mucho más rápidos.",
+    "source": {
+      "title": "Bubble sort",
+      "url": "https://en.wikipedia.org/wiki/Bubble_sort",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-026",
+    "topic": "programacion",
+    "statement": "JSON es un lenguaje de programación compilado que requiere un entorno de desarrollo para funcionar.",
+    "answer": false,
+    "explanation": "JSON es un formato de texto para intercambiar datos con claves y valores, parecido a objetos. Se lee con cualquier parser y no necesita compilación ni IDE.",
+    "source": {
+      "title": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-027",
+    "topic": "programacion",
+    "statement": "El puerto por defecto de HTTP es el 8080, el mismo que el de HTTPS.",
+    "answer": false,
+    "explanation": "HTTP usa por defecto el 80 y HTTPS el 443. El 8080 es una alternativa común en servidores de desarrollo, pero no es el puerto estándar.",
+    "source": {
+      "title": "List of TCP and UDP port numbers",
+      "url": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-028",
+    "topic": "programacion",
+    "statement": "HTTPS solo protege los datos del formulario, no la URL ni las cabeceras de la petición.",
+    "answer": false,
+    "explanation": "El cifrado TLS cubre todo el mensaje HTTP, incluida la URL, las cabeceras y el cuerpo. Un atacante puede ver que hay una conexión y qué dominio se consulta, pero no el contenido.",
+    "source": {
+      "title": "HTTPS",
+      "url": "https://en.wikipedia.org/wiki/HTTPS",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-029",
+    "topic": "programacion",
+    "statement": "La memoria ROM es volátil y se borra automáticamente cada vez que se apaga el ordenador.",
+    "answer": false,
+    "explanation": "ROM es de lectura y no se modifica normalmente, y conserva su contenido sin energía. La RAM sí es volátil; el almacenamiento persistente va en discos o tarjetas de memoria.",
+    "source": {
+      "title": "Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "prog-030",
+    "topic": "programacion",
+    "statement": "La búsqueda binaria sirve en listas desordenadas porque siempre divide la lista por la mitad.",
+    "answer": false,
+    "explanation": "Sin orden no se puede saber en qué mitad buscar el dato, así que el resultado puede fallar. La búsqueda binaria exige una secuencia ordenada o una estructura que permita localizar el elemento.",
+    "source": {
+      "title": "Binary search algorithm",
+      "url": "https://en.wikipedia.org/wiki/Binary_search_algorithm",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-001",
+    "topic": "ia",
+    "statement": "La prueba de Turing, propuesta por Alan Turing en 1950, mide si una máquina puede mantener una conversación indistinguible de una persona.",
+    "answer": true,
+    "explanation": "Turing la formuló como el juego de la imitación: no hace falta acertar, sino que el interrogador no distinga la máquina de una persona en una conversación. Su artículo se titula Computing Machinery and Intelligence.",
+    "source": {
+      "title": "Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "publisher": "Wikipedia",
+      "year": 1950
+    }
+  },
+  {
+    "id": "ia-002",
+    "topic": "ia",
+    "statement": "El transformer, introducido en 2017, procesa secuencias usando atención para ponderar qué partes de la entrada importan.",
+    "answer": true,
+    "explanation": "Su trabajo Attention Is All You Need propuso sustituir en gran medida convoluciones y recurrencias por mecanismos de atención. Eso permitió paralelizar el entrenamiento y es la base de muchos modelos actuales.",
+    "source": {
+      "title": "Transformer (deep learning architecture)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+      "publisher": "Wikipedia",
+      "year": 2017
+    }
+  },
+  {
+    "id": "ia-003",
+    "topic": "ia",
+    "statement": "GPT significa Generative Pre-trained Transformer y describe modelos entrenados primero con texto y luego para tareas concretas.",
+    "answer": true,
+    "explanation": "La etapa inicial aprende a predecir el siguiente token a partir de enormes corpus. Después se ajustan con instrucciones o retroalimentación para mejorar la utilidad y la seguridad.",
+    "source": {
+      "title": "Generative pre-trained transformer",
+      "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+      "publisher": "Wikipedia",
+      "year": 2018
+    }
+  },
+  {
+    "id": "ia-004",
+    "topic": "ia",
+    "statement": "Los modelos de difusión generan imágenes empezando por ruido y aprenden a eliminarlo poco a poco.",
+    "answer": true,
+    "explanation": "Durante el entrenamiento se les añade ruido a imágenes reales y se les pide predecirlo o quitarlo. Al generar, parten de ruido aleatorio y van limpiando la imagen en varios pasos.",
+    "source": {
+      "title": "Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "publisher": "Wikipedia",
+      "year": 2015
+    }
+  },
+  {
+    "id": "ia-005",
+    "topic": "ia",
+    "statement": "El argumento de la habitación china, de John Searle en 1980, sostiene que simular comprensión no equivale a tenerla.",
+    "answer": true,
+    "explanation": "Searle imagina a una persona que sigue instrucciones en inglés para producir respuestas en chino correctas sin entender el idioma. Para él, manipular símbolos no basta para la conciencia o el significado.",
+    "source": {
+      "title": "Chinese room",
+      "url": "https://en.wikipedia.org/wiki/Chinese_room",
+      "publisher": "Wikipedia",
+      "year": 1980
+    }
+  },
+  {
+    "id": "ia-006",
+    "topic": "ia",
+    "statement": "La retropropagación calcula los gradientes del error respecto a los pesos para ajustarlos en el entrenamiento de una red neuronal.",
+    "answer": true,
+    "explanation": "Propaga la diferencia entre la salida esperada y la obtenida desde la salida hacia la entrada, capa por capa. Esos valores indican hacia dónde mover cada peso para reducir la pérdida.",
+    "source": {
+      "title": "Backpropagation",
+      "url": "https://en.wikipedia.org/wiki/Backpropagation",
+      "publisher": "Wikipedia",
+      "year": 1986
+    }
+  },
+  {
+    "id": "ia-007",
+    "topic": "ia",
+    "statement": "El sobreajuste ocurre cuando un modelo aprende muy bien los datos de entrenamiento pero falla con datos nuevos.",
+    "answer": true,
+    "explanation": "El modelo memoriza detalles o ruido específicos en vez del patrón general. La señal típica es un error de entrenamiento bajo y un error de validación o prueba que sube.",
+    "source": {
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "publisher": "Wikipedia",
+      "year": 1990
+    }
+  },
+  {
+    "id": "ia-008",
+    "topic": "ia",
+    "statement": "El aprendizaje por refuerzo entrena a un agente con recompensas y castigos según las acciones que lleva a cabo.",
+    "answer": true,
+    "explanation": "El agente prueba acciones, observa la recompensa o penalización y ajusta su política para obtener más beneficio con el tiempo. No siempre necesita ejemplos etiquetados de la solución ideal.",
+    "source": {
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-009",
+    "topic": "ia",
+    "statement": "MNIST es un conjunto de imágenes de dígitos manuscritos de 28 por 28 píxeles muy usado para entrenar y probar visión por computador.",
+    "answer": true,
+    "explanation": "Contiene 60.000 imágenes para entrenar y 10.000 para probar, con una etiqueta del dígito. Su tamaño y dificultad moderada lo convirtieron en una prueba estándar de clasificación.",
+    "source": {
+      "title": "MNIST database",
+      "url": "https://en.wikipedia.org/wiki/MNIST",
+      "publisher": "Wikipedia",
+      "year": 1998
+    }
+  },
+  {
+    "id": "ia-010",
+    "topic": "ia",
+    "statement": "Una alucinación en IA es una respuesta que suena fluida pero incluye datos falsos o inventados presentados como ciertos.",
+    "answer": true,
+    "explanation": "Los modelos de lenguaje generan texto plausible palabra a palabra y no consultan necesariamente una fuente verificable, así que pueden citar autores, fechas o cifras inexistentes.",
+    "source": {
+      "title": "Hallucination (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-011",
+    "topic": "ia",
+    "statement": "Las redes neuronales convolucionales usan capas que detectan patrones locales y son especialmente habituales en visión por computador.",
+    "answer": true,
+    "explanation": "Los filtros recorren la imagen compartiendo pesos, lo que aprovecha la estructura espacial y reduce parámetros frente a una red densa. Sirven para reconocer objetos, rostros y texturas.",
+    "source": {
+      "title": "Convolutional neural network",
+      "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network",
+      "publisher": "Wikipedia",
+      "year": 1998
+    }
+  },
+  {
+    "id": "ia-012",
+    "topic": "ia",
+    "statement": "En aprendizaje supervisado el modelo aprende a partir de ejemplos que ya incluyen la respuesta o la etiqueta correcta.",
+    "answer": true,
+    "explanation": "El algoritmo compara sus predicciones con las etiquetas y ajusta los parámetros para reducir el error. Cuando no hay etiquetas, se recurre a aprendizaje no supervisado o por refuerzo.",
+    "source": {
+      "title": "Supervised learning",
+      "url": "https://en.wikipedia.org/wiki/Supervised_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-013",
+    "topic": "ia",
+    "statement": "AlphaFold, de DeepMind, predice la estructura tridimensional de las proteínas a partir de su secuencia de aminoácidos.",
+    "answer": true,
+    "explanation": "Su versión 2 obtuvo resultados muy precisos en el reto CASP14 en 2020 y desde entonces se ha usado para explorar proteínas cuya estructura no se conocía. No resuelve por completo el plegamiento.",
+    "source": {
+      "title": "AlphaFold",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold",
+      "publisher": "Wikipedia",
+      "year": 2020
+    }
+  },
+  {
+    "id": "ia-014",
+    "topic": "ia",
+    "statement": "El aprendizaje supervisado no necesita datos etiquetados, porque el modelo descubre por sí solo la respuesta correcta.",
+    "answer": false,
+    "explanation": "Sin etiquetas no hay qué comparar para corregir el modelo. El aprendizaje supervisado depende de ejemplos con la respuesta, mientras que el no supervisado busca patrones sin esas respuestas.",
+    "source": {
+      "title": "Supervised learning",
+      "url": "https://en.wikipedia.org/wiki/Supervised_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-015",
+    "topic": "ia",
+    "statement": "Un modelo de lenguaje responde consultando una base de datos de hechos y devuelve solo lo que está ahí.",
+    "answer": false,
+    "explanation": "Los modelos de lenguaje generan texto de forma probabilística a partir de patrones aprendidos. Pueden alucinar y no siempre tienen acceso a una base de datos externa en el momento de responder.",
+    "source": {
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-016",
+    "topic": "ia",
+    "statement": "La inteligencia artificial siempre necesita que alguien escriba reglas manuales para cada caso que pueda aparecer.",
+    "answer": false,
+    "explanation": "El aprendizaje automático busca patrones en datos y generaliza a casos nuevos sin reglas escritas una por una. Los sistemas simbólicos usan reglas, pero no son el único enfoque ni el dominante.",
+    "source": {
+      "title": "Machine learning",
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-017",
+    "topic": "ia",
+    "statement": "Un modelo de difusión crea imágenes combinando dos fotos y no usa ruido ni procesado iterativo.",
+    "answer": false,
+    "explanation": "La difusión parte de ruido aleatorio y va eliminándolo paso a paso con una red entrenada para eso. El resultado se genera desde una señal sin imagen inicial, no mezclando fotos.",
+    "source": {
+      "title": "Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "publisher": "Wikipedia",
+      "year": 2015
+    }
+  },
+  {
+    "id": "ia-018",
+    "topic": "ia",
+    "statement": "El sobreajuste es que un modelo generaliza tan bien que rendirá igual en datos de entrenamiento y nuevos.",
+    "answer": false,
+    "explanation": "Es lo contrario: el sobreajuste memoriza el conjunto de entrenamiento y rinde peor fuera de él. Un modelo bien generalizado muestra errores similares en entrenamiento y datos nuevos.",
+    "source": {
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "publisher": "Wikipedia",
+      "year": 1990
+    }
+  },
+  {
+    "id": "ia-019",
+    "topic": "ia",
+    "statement": "Los transformers se basan solo en convoluciones locales y no necesitan atención entre las posiciones de la secuencia.",
+    "answer": false,
+    "explanation": "El transformer se define por su mecanismo de atención, que relaciona cada posición con las demás. Las convoluciones pueden aparecer en variantes, pero la atención es su rasgo central.",
+    "source": {
+      "title": "Transformer (deep learning architecture)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+      "publisher": "Wikipedia",
+      "year": 2017
+    }
+  },
+  {
+    "id": "ia-020",
+    "topic": "ia",
+    "statement": "El aprendizaje por refuerzo solo aprende cuando un humano corrige cada acción del agente.",
+    "answer": false,
+    "explanation": "El agente recibe recompensas o penalizaciones del entorno y aprende por ensayo y error. Las correcciones humanas pueden usarse en algunos casos, pero no son requisito.",
+    "source": {
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-021",
+    "topic": "ia",
+    "statement": "La prueba de Turing sirve para medir si una máquina puede sentir emociones y tener conciencia.",
+    "answer": false,
+    "explanation": "La prueba original evalúa la imitación de una conversación, no emociones ni conciencia. Turing planteó un criterio observable de comportamiento, y la consciencia sigue siendo un problema abierto.",
+    "source": {
+      "title": "Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "publisher": "Wikipedia",
+      "year": 1950
+    }
+  },
+  {
+    "id": "ia-022",
+    "topic": "ia",
+    "statement": "AlphaFold fue desarrollado por Google Research para traducir texto a código y mejorar a los programadores.",
+    "answer": false,
+    "explanation": "AlphaFold es de DeepMind y predice estructuras de proteínas. La traducción texto a código corresponde a asistentes de programación basados en modelos de lenguaje, un área distinta.",
+    "source": {
+      "title": "AlphaFold",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold",
+      "publisher": "Wikipedia",
+      "year": 2020
+    }
+  },
+  {
+    "id": "ia-023",
+    "topic": "ia",
+    "statement": "El aprendizaje no supervisado necesita etiquetas de salida para entrenar el modelo.",
+    "answer": false,
+    "explanation": "Sin etiquetas el modelo busca estructuras en los datos, como agrupamientos o reducciones de dimensión. Con etiquetas hablamos de aprendizaje supervisado.",
+    "source": {
+      "title": "Unsupervised learning",
+      "url": "https://en.wikipedia.org/wiki/Unsupervised_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-024",
+    "topic": "ia",
+    "statement": "La prueba de Turing fue propuesta en 1980, cuando se popularizó la inteligencia artificial comercial.",
+    "answer": false,
+    "explanation": "Turing la presentó en su artículo de 1950, Computing Machinery and Intelligence. En 1980 ya había debates sobre consciencia y computación, pero la prueba es anterior.",
+    "source": {
+      "title": "Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "publisher": "Wikipedia",
+      "year": 1950
+    }
+  },
+  {
+    "id": "ia-025",
+    "topic": "ia",
+    "statement": "La salida de un modelo generativo siempre es verdadera y se puede verificar sin contexto adicional.",
+    "answer": false,
+    "explanation": "Los modelos pueden producir afirmaciones falsas con total apariencia de exactitud. Por eso conviene contrastar con fuentes y comprobar cifras, citas y referencias antes de usar su salida.",
+    "source": {
+      "title": "Hallucination (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-001",
+    "topic": "diseno",
+    "statement": "En WCAG 2.2, el texto normal necesita un contraste mínimo de 4.5:1, mientras que el texto grande alcanza con 3:1.",
+    "answer": true,
+    "explanation": "El nivel AA exige 4.5:1 para texto normal y 3:1 para texto grande, definido como al menos 18 pt o 14 pt en negrita. El nivel AAA sube a 7:1 y 4.5:1, pero no es el requisito habitual.",
+    "source": {
+      "title": "Understanding Success Criterion 1.4.3: Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+      "publisher": "W3C Web Accessibility Initiative",
+      "year": 2023
+    }
+  },
+  {
+    "id": "dis-002",
+    "topic": "diseno",
+    "statement": "El retina humano contiene unos 6 millones de conos y entre 100 y 120 millones de bastones, y los conos se dividen en tres tipos.",
+    "answer": true,
+    "explanation": "Los tres tipos de conos (cortos, medios y largos ondas) permiten la visión tricromática; los bastones, mucho más numerosos, sirven sobre todo con poca luz. La proporción es de aproximadamente un cono por cada veinte bastones.",
+    "source": {
+      "title": "Physiology, Eye - StatPearls - NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470322",
+      "publisher": "NCBI Bookshelf / StatPearls (NIH)",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-003",
+    "topic": "diseno",
+    "statement": "La daltonismo rojo-verde afecta a aproximadamente 1 de cada 12 hombres y 1 de cada 200 mujeres en poblaciones de ascendencia europea del norte.",
+    "answer": true,
+    "explanation": "Los genes de los conos rojo y verde están en el cromosoma X: los hombres tienen uno solo y las mujeres dos, que suelen bastar para compensar. Por eso es mucho más frecuente en hombres.",
+    "source": {
+      "title": "Color vision deficiency - MedlinePlus Genetics",
+      "url": "https://medlineplus.gov/genetics/condition/color-vision-deficiency/",
+      "publisher": "MedlinePlus (NIH)",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-004",
+    "topic": "diseno",
+    "statement": "Helvetica fue dibujada por Max Miedinger para la Haas Type Foundry y se lanzó en 1957 originalmente como Neue Haas Grotesk.",
+    "answer": true,
+    "explanation": "Miedinger trabajaba bajo la dirección de Eduard Hoffmann en la fundaria suiza de Haas. El nombre Helvetica, de Helvetia (latín por Suiza), se adoptó después cuando Stempel y Linotype lo comercializaron internacionalmente.",
+    "source": {
+      "title": "Helvetica",
+      "url": "https://en.wikipedia.org/wiki/Helvetica",
+      "publisher": "Wikipedia",
+      "year": 2025
+    }
+  },
+  {
+    "id": "dis-005",
+    "topic": "diseno",
+    "statement": "La expresión sans-serif proviene del francés sans, que significa sin, y describe tipografías sin las serifas, esos remates en los extremos de los trazos.",
+    "answer": true,
+    "explanation": "Los serifados llevan esos remates decorativos; los sans serif no los tienen y suelen mostrar trazos de grosor más uniforme. El término se empezó a usar en la imprenta a comienzos del siglo XIX.",
+    "source": {
+      "title": "Sans serif - Fonts Knowledge",
+      "url": "https://fonts.google.com/knowledge/glossary/sans_serif",
+      "publisher": "Google Fonts",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-006",
+    "topic": "diseno",
+    "statement": "Las columnas del Partenón tienen un leve abombamiento convexo que se estrecha hacia arriba, un recurso conocido como entasis.",
+    "answer": true,
+    "explanation": "Esa curvatura suave compensa la ilusión óptica de que una columna recta y estrechada se ve hueca o débil. También el edificio curva la base y engrosa las cuatro columnas de las esquinas, así que la rectitud es una apariencia calculada.",
+    "source": {
+      "title": "Parthenon - Architecture and sculpture",
+      "url": "https://www.britannica.com/topic/Parthenon/Architecture-and-sculpture",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2026
+    }
+  },
+  {
+    "id": "dis-007",
+    "topic": "diseno",
+    "statement": "El color del año de Pantone para 2024 fue Peach Fuzz, el PANTONE 13-1023, un tono pechuga sedoso.",
+    "answer": true,
+    "explanation": "Pantone lo anunció a finales de 2023 y lo describió como un color que invita a cuidarse y a los demás. Para 2025 eligió Mocha Mousse, un marrón cálido, de modo que Peach Fuzz ya no es el color vigente.",
+    "source": {
+      "title": "PANTONE 13-1023 Peach Fuzz - Pantone Color of the Year 2024",
+      "url": "https://www.pantone.com/na/en-us/color-of-the-year/2024",
+      "publisher": "Pantone",
+      "year": 2023
+    }
+  },
+  {
+    "id": "dis-008",
+    "topic": "diseno",
+    "statement": "En el modelo aditivo RGB, los colores primarios de la luz son rojo, amarillo y azul.",
+    "answer": false,
+    "explanation": "Es falso: en la mezcla aditiva de luz los primarios son rojo, verde y azul (RGB). El amarillo es un secundario que se obtiene mezclando rojo y verde a igualdad.",
+    "source": {
+      "title": "RGB color model",
+      "url": "https://www.britannica.com/science/RGB-color-model",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-009",
+    "topic": "diseno",
+    "statement": "El nivel AAA de WCAG exige 4.5:1 de contraste para todo texto y es el nivel que la mayoría de las webs debe cumplir obligatoriamente.",
+    "answer": false,
+    "explanation": "Falso: el 4.5:1 corresponde al nivel AA, que es el umbral habitual; AAA pide 7:1 para texto normal y 4.5:1 para texto grande. Además AAA no es un requisito legal general, sino un nivel más exigente y opcional.",
+    "source": {
+      "title": "Understanding Success Criterion 1.4.6: Contrast (Enhanced)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced",
+      "publisher": "W3C Web Accessibility Initiative",
+      "year": 2023
+    }
+  },
+  {
+    "id": "dis-010",
+    "topic": "diseno",
+    "statement": "El kerning ajusta el espacio entre todas las letras de un párrafo, mientras que el tracking corrige la separación de dos letras concretas.",
+    "answer": false,
+    "explanation": "Están invertidos: el kerning es el ajuste fino entre dos caracteres específicos y el tracking reparte un mismo espacio de forma uniforme en una palabra, una línea o un párrafo.",
+    "source": {
+      "title": "Kerning, Tracking, Leading & Spacing in Typography: What's the Difference?",
+      "url": "https://typetype.org/blog/kerning-tracking-leading-and-spacing-in-typography/",
+      "publisher": "TypeType",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-011",
+    "topic": "diseno",
+    "statement": "La mayoría de las personas con daltonismo rojo-verde perciben el mundo en negro y blanco y no distinguen ningún color.",
+    "answer": false,
+    "explanation": "Es un mito: casi todos con daltonismo ven color, pero confunden matices de rojo, verde, naranja o marrón. Solo la acromatopsia completa, muy rara, produce una visión esencialmente en grises.",
+    "source": {
+      "title": "What Is Color Blindness?",
+      "url": "https://colorblind.org/guides/what-is-color-blindness",
+      "publisher": "Color Blind Collective",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-012",
+    "topic": "diseno",
+    "statement": "El color del año de Pantone para 2025 fue Peach Fuzz, el mismo tono que se eligió para 2024.",
+    "answer": false,
+    "explanation": "Falso: Peach Fuzz fue el color de 2024; para 2025 Pantone eligió Mocha Mousse (PANTONE 17-1230), un marrón cálido que supone un cambio de familia cromática.",
+    "source": {
+      "title": "Pantone Color of the Year 2025",
+      "url": "https://www.pantone.com/eu/en/color-of-the-year/2025",
+      "publisher": "Pantone",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-013",
+    "topic": "diseno",
+    "statement": "Las tipografías sans serif se llaman así porque llevan serifas pequeñas y las serifadas son justo las que no las tienen.",
+    "answer": false,
+    "explanation": "Está al revés: sans serif significa sin serifas y no tiene esos remates; las tipografías serifadas los sí poseen en los extremos de los trazos. El nombre viene del francés sans, sin.",
+    "source": {
+      "title": "Focus: Sans Serif Typefaces",
+      "url": "https://openlab.citytech.cuny.edu/clarkeadv1227/type-history/focus-sans-serif-typefaces",
+      "publisher": "City Tech OpenLab (CUNY)",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-014",
+    "topic": "diseno",
+    "statement": "La paleta de 216 colores web-safe sigue siendo la recomendación para diseñar webs hoy, porque garantiza el mismo color en cualquier monitor.",
+    "answer": false,
+    "explanation": "Es falso: la paleta nació para monitores de 256 colores y hoy es un artefacto histórico; las pantallas modernas muestran millones de colores y cualquier color se reproduce correctamente. Usarla solo limita la creatividad sin ventaja.",
+    "source": {
+      "title": "Web colors",
+      "url": "https://en.wikipedia.org/wiki/Web-safe_colors",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "dis-015",
+    "topic": "diseno",
+    "statement": "Helvetica fue diseñada por Paul Renner, el mismo diseñador de Futura, y se publicó en 1957.",
+    "answer": false,
+    "explanation": "Falso: Helvetica es de Max Miedinger para la Haas Type Foundry; Paul Renner fue el autor de Futura, una fuente anterior que influyó en la estética de los años veinte y treinta.",
+    "source": {
+      "title": "Helvetica",
+      "url": "https://en.wikipedia.org/wiki/Helvetica",
+      "publisher": "Wikipedia",
+      "year": 2025
+    }
+  },
+  {
+    "id": "actual-001",
+    "topic": "actualidad",
+    "statement": "La Estación Espacial Internacional ha tenido una presencia humana continua desde el 2 de noviembre de 2000, con la tripulación de la Expedición 1.",
+    "answer": true,
+    "explanation": "Ese día llegaron Shepherd, Gidzenko y Krikalev y desde entonces alguien ha estado siempre a bordo, salvo breves transiciones entre cuadrillas. La estación sigue operando como laboratorio orbital.",
+    "source": {
+      "title": "International Space Station",
+      "url": "https://www.nasa.gov/reference/international-space-station",
+      "publisher": "NASA",
+      "year": 2025
+    }
+  },
+  {
+    "id": "actual-002",
+    "topic": "actualidad",
+    "statement": "La primera web de la historia, info.cern.ch, se puso en línea en 1991 y alojaba la explicación del proyecto del World Wide Web.",
+    "answer": true,
+    "explanation": "Estaba alojada en un ordenador NeXT de Tim Berners-Lee en el CERN y su primera dirección era info.cern.ch/hypertext/WWW/TheProject.html. El propio CERN conserva una versión restaurada de esa página.",
+    "source": {
+      "title": "A short history of the Web",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web",
+      "publisher": "CERN",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-003",
+    "topic": "actualidad",
+    "statement": "El Rubik's Cube lo creó Ernő Rubik en 1974 como modelo para enseñar geometría y tiene más de 43 quintillones de combinaciones posibles.",
+    "answer": true,
+    "explanation": "Rubik tardó un mes en resolver su prototipo y el número de estados es 43.252.003.274.489.856.000. Se demostró en 2010 que cualquier configuración se puede resolver con como máximo 20 movimientos.",
+    "source": {
+      "title": "And it keeps on turning",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2024/11/and-it-keeps-on-turning.html",
+      "publisher": "ETH Zurich",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-004",
+    "topic": "actualidad",
+    "statement": "La Gran Muralla China no es visible a simple vista desde el espacio, ni siquiera desde la órbita baja, pese a su enorme longitud.",
+    "answer": true,
+    "explanation": "Es un mito extendido: la muralla es estrecha y su color se parece al terreno, así que el ojo humano no la resuelve y los astronautas no la ven. Las imágenes que se muestran se hacen con teleobjetivos, no a simple vista.",
+    "source": {
+      "title": "FAQ - Gateway to Astronaut Photography",
+      "url": "https://eol.jsc.nasa.gov/faq",
+      "publisher": "NASA Earth Observatory / Johnson Space Center",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-005",
+    "topic": "actualidad",
+    "statement": "El unicornio es el animal nacional de Escocia y, en la mitología celta, símbolo de pureza y fuerza.",
+    "answer": true,
+    "explanation": "VisitScotland lo presenta como el animal nacional del país: la criatura mítica simboliza pureza y fuerza en la mitología celta. Escocia lo ha convertido en un emblema reconocible, con su propio Día Nacional del Unicornio en abril.",
+    "source": {
+      "title": "The Unicorn, Scotland's National Animal",
+      "url": "https://www.scotland.org/inspiration/what-is-the-national-animal-of-scotland",
+      "publisher": "VisitScotland",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-006",
+    "topic": "actualidad",
+    "statement": "El sudoku nació como puzle estadounidense llamado Number Place en 1979 y Nikoli lo introdujo en Japón en 1984 con el nombre sudoku.",
+    "answer": true,
+    "explanation": "Howard Garns lo publicó anónimamente en una revista de rompecabezas de Nueva York; Nikoli lo adoptó y lo popularizó en Japón, donde suji significa número y dokoku único. El éxito mundial llegó después, con los periódicos a partir de 2004.",
+    "source": {
+      "title": "Sudoku",
+      "url": "https://www.nikoli.co.jp/en/puzzles/sudoku",
+      "publisher": "Nikoli",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-007",
+    "topic": "actualidad",
+    "statement": "El Nobel de Fisiología o Medicina de 2024 fue para Victor Ambros y Gary Ruvkun por descubrir el microARN y su papel en la regulación de la expresión génica.",
+    "answer": true,
+    "explanation": "Sus trabajos de 1993 en el gusano C. elegans mostraron que un ARN corto no codificaba proteína y regulaba otros genes. Ese mecanismo resulta ser antiguo y está presente en muchos animales; el premio se repartió en dos mitades.",
+    "source": {
+      "title": "The Nobel Prize in Physiology or Medicine 2024",
+      "url": "https://www.nobelprize.org/prizes/medicine/2024/summary",
+      "publisher": "Nobel Prize Outreach",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-008",
+    "topic": "actualidad",
+    "statement": "Doce personas han pisado la Luna, todas astronautas de las misiones Apolo entre 1969 y 1972, y otras 24 lo hicieron en la era Apolo.",
+    "answer": true,
+    "explanation": "Los doce fueron todos estadounidenses y lo hicieron en seis misiones de alunizaje; el último fue Cernan y Schmitt en Apolo 17. En total, 24 personas viajaron a la Luna en la era Apolo, pero solo doce descendieron a su superficie.",
+    "source": {
+      "title": "Moonwalkers",
+      "url": "https://science.nasa.gov/moon/moon-walkers/",
+      "publisher": "NASA Science",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-009",
+    "topic": "actualidad",
+    "statement": "La Estación Espacial Internacional lleva habitada de forma continua desde 1998, cuando se inició su montaje.",
+    "answer": false,
+    "explanation": "Falso: la estación se empezó a ensamblar en 1998, pero la presencia humana continua comenzó el 2 de noviembre de 2000 con la Expedición 1. Antes de eso hubo módulos y visitas, pero no una tripulación permanente.",
+    "source": {
+      "title": "International Space Station",
+      "url": "https://www.nasa.gov/reference/international-space-station",
+      "publisher": "NASA",
+      "year": 2025
+    }
+  },
+  {
+    "id": "actual-010",
+    "topic": "actualidad",
+    "statement": "La Gran Muralla China es el único edificio humano que se puede ver a simple vista desde la Luna.",
+    "answer": false,
+    "explanation": "Es un mito doble: desde la Luna no se distingue ninguna estructura artificial a simple vista y, en órbita baja, la muralla tampoco se ve con el ojo desnudo por su estrechura y su color. Se muestran fotos hechas con teleobjetivo.",
+    "source": {
+      "title": "No, You Can't See the Great Wall of China from Space",
+      "url": "https://www.scientificamerican.com/article/no-you-cant-see-the-great-wall-of-china-from-space",
+      "publisher": "Scientific American",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-011",
+    "topic": "actualidad",
+    "statement": "El sudoku fue inventado en Japón en los años setenta y se llamaba así desde su primera aparición.",
+    "answer": false,
+    "explanation": "Falso: el origen es estadounidense, con Number Place publicado en 1979; Nikoli lo introdujo en 1984 y acuñó el nombre sudoku (suji número, dokoku único). Japón fue el lugar donde se hizo popular, no donde nació.",
+    "source": {
+      "title": "Sudoku",
+      "url": "https://www.britannica.com/topic/Sudoku",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2026
+    }
+  },
+  {
+    "id": "actual-012",
+    "topic": "actualidad",
+    "statement": "Tim Berners-Lee inventó la web en MIT en 1993 y la publicó sin restricciones para todo el mundo.",
+    "answer": false,
+    "explanation": "Falso: lo propuso en marzo de 1989 mientras trabajaba en el CERN y el software se hizo público en 1991 y se puso en dominio público en abril de 1993. MIT fue sede de uno de los primeros servidores, no del invento.",
+    "source": {
+      "title": "A short history of the Web",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web",
+      "publisher": "CERN",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-013",
+    "topic": "actualidad",
+    "statement": "Solo seis personas han caminado sobre la Luna y el resto de los viajes se limitaron a órbita.",
+    "answer": false,
+    "explanation": "Falso: doce astronautas de seis misiones Apolo caminaron sobre la Luna entre 1969 y 1972; otros viajaron sin alunizar, de modo que 24 personas viajaron a la Luna en la era Apolo y solo doce pisaron su superficie.",
+    "source": {
+      "title": "Moonwalkers",
+      "url": "https://science.nasa.gov/moon/moon-walkers/",
+      "publisher": "NASA Science",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-014",
+    "topic": "actualidad",
+    "statement": "El Nobel de Fisiología o Medicina de 2024 reconoció el desarrollo de la edición de genes con CRISPR.",
+    "answer": false,
+    "explanation": "Falso: el Nobel de 2024 fue por el microARN, a Ambros y Ruvkun. El premio por CRISPR se dio en 2020, a Jennifer Doudna y Emmanuelle Charpentier por la herramienta de edición de genoma.",
+    "source": {
+      "title": "The Nobel Prize in Physiology or Medicine 2024",
+      "url": "https://www.nobelprize.org/prizes/medicine/2024/summary",
+      "publisher": "Nobel Prize Outreach",
+      "year": 2024
+    }
+  },
+  {
+    "id": "actual-015",
+    "topic": "actualidad",
+    "statement": "Las Naciones Unidas están formadas por 195 Estados miembros.",
+    "answer": false,
+    "explanation": "Falso: la ONU tiene 193 Estados miembros desde la admisión de Sudán del Sur en 2011. Las otras dos entidades que suelen contarse son observadores, no miembros con voto en la Asamblea.",
+    "source": {
+      "title": "About Us",
+      "url": "https://www.un.org/en/about-us",
+      "publisher": "United Nations",
+      "year": 2026
+    }
+  },
+  {
+    "id": "econ-001",
+    "topic": "economia",
+    "statement": "El euro es la moneda oficial de 21 Estados miembros de la Unión Europea, aunque no de los 27, porque otros usan sus propias divisas.",
+    "answer": true,
+    "explanation": "Bulgaria ingresó en el área del euro en 2026, que explica el paso de 20 a 21. La zona del euro comparte una sola política monetaria fijada por el Banco Central Europeo y los otros seis miembros de la UE conservan su moneda.",
+    "source": {
+      "title": "What is the euro area?",
+      "url": "https://economy-finance.ec.europa.eu/euro/what-euro-area_en",
+      "publisher": "European Commission",
+      "year": 2026
+    }
+  },
+  {
+    "id": "econ-002",
+    "topic": "economia",
+    "statement": "El euro se creó el 1 de enero de 1999 como dinero contable y las monedas y billetes llegaron a circular el 1 de enero de 2002.",
+    "answer": true,
+    "explanation": "Durante los primeros tres años fue una moneda invisible, usada en contabilidad y pagos electrónicos, mientras se producían los billetes y se adaptaban los sistemas. El cambio de efectivo fue el mayor de la historia y se completó en 2002.",
+    "source": {
+      "title": "Our money",
+      "url": "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+      "publisher": "European Central Bank",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-003",
+    "topic": "economia",
+    "statement": "El Banco Mundial tiene su sede en Washington D.C., en la calle 1818 H Street NW, y no en Nueva York.",
+    "answer": true,
+    "explanation": "El Grupo Banco Mundial se instaló allí tras su creación en 1944 y cuenta con oficinas en más de 120 países. Su sede central aloja la dirección y las instituciones del Grupo.",
+    "source": {
+      "title": "United States | World Bank Group",
+      "url": "https://www.worldbank.org/ext/en/country/unitedstates",
+      "publisher": "World Bank Group",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-004",
+    "topic": "economia",
+    "statement": "El índice de Gini varía de 0 a 1, donde 0 indica igualdad perfecta y 1 desigualdad perfecta.",
+    "answer": true,
+    "explanation": "Se calcula a partir de la curva de Lorenz y mide cuánto se aparta la distribución de una igualitaria. Un valor de 1 significa que una sola persona recibiría toda la renta o consumo y los demás nada.",
+    "source": {
+      "title": "Measuring inequality: what is the Gini coefficient?",
+      "url": "https://ourworldindata.org/what-is-the-gini-coefficient",
+      "publisher": "Our World in Data",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-005",
+    "topic": "economia",
+    "statement": "El 15 de agosto de 1971, Nixon suspendió la convertibilidad del dólar a oro y puso fin al sistema de tipos de cambio fijos de Bretton Woods.",
+    "answer": true,
+    "explanation": "Ese movimiento, conocido como shock de Nixon, rompió el compromiso de cambiar dólares por oro a 35 dólares la onza. El sistema ya estaba desestabilizado y colapsó poco después, dentro de los setenta.",
+    "source": {
+      "title": "Nixon Ends Convertibility of U.S. Dollars to Gold and Announces Wage/Price Controls",
+      "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+      "publisher": "Federal Reserve History",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-006",
+    "topic": "economia",
+    "statement": "El Bitcoin tiene un límite de emisión fijo en 21 millones de monedas, con reducciones a la mitad cada 210.000 bloques.",
+    "answer": true,
+    "explanation": "La emisión empieza con 50 BTC por bloque y se corta a la mitad cada 210.000 bloques, aproximadamente cada cuatro años, hasta llegar a cero hacia 2140. Ese tope está en el código y lo validan todos los nodos.",
+    "source": {
+      "title": "FAQ - Bitcoin",
+      "url": "https://bitcoin.org/en/faq",
+      "publisher": "Bitcoin.org",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-007",
+    "topic": "economia",
+    "statement": "El IPC mide el cambio medio de precios de una cesta de bienes y servicios consumidos por los hogares urbanos.",
+    "answer": true,
+    "explanation": "La cesta se elabora con datos de gasto familiar y pesa cada producto según lo que la gente compra de verdad. El índice sirve para medir la inflación vivida por los consumidores y se usa para indexar pensiones y ajustar salarios.",
+    "source": {
+      "title": "Consumer Price Index Frequently Asked Questions",
+      "url": "https://stats.bls.gov/cpi/questions-and-answers.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-008",
+    "topic": "economia",
+    "statement": "El euro es la moneda oficial de los 27 Estados miembros de la Unión Europea.",
+    "answer": false,
+    "explanation": "Falso: solo 21 miembros usan el euro; los otros seis conservan sus divisas, con Dinamarca como caso de derogación. La zona del euro es un subconjunto de la UE, no equivalente a toda ella.",
+    "source": {
+      "title": "What is the euro area?",
+      "url": "https://economy-finance.ec.europa.eu/euro/what-euro-area_en",
+      "publisher": "European Commission",
+      "year": 2026
+    }
+  },
+  {
+    "id": "econ-009",
+    "topic": "economia",
+    "statement": "El Banco Mundial tiene su sede en Nueva York, junto a la ONU.",
+    "answer": false,
+    "explanation": "Falso: su sede central está en Washington D.C., en 1818 H Street NW. Nueva York es sede de la ONU, no del Banco Mundial, que se creó en Bretton Woods en 1944.",
+    "source": {
+      "title": "United States | World Bank Group",
+      "url": "https://www.worldbank.org/ext/en/country/unitedstates",
+      "publisher": "World Bank Group",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-010",
+    "topic": "economia",
+    "statement": "Un índice de Gini de 1 significa igualdad perfecta y un valor de 0 desigualdad total.",
+    "answer": false,
+    "explanation": "Está invertido: el 0 es igualdad perfecta, cuando todos tienen el mismo ingreso, y el 1 es desigualdad perfecta, cuando una sola persona recibe todo. Los valores intermedios expresan cuánto se aparta la distribución de la igualdad.",
+    "source": {
+      "title": "Measuring inequality: what is the Gini coefficient?",
+      "url": "https://ourworldindata.org/what-is-the-gini-coefficient",
+      "publisher": "Our World in Data",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-011",
+    "topic": "economia",
+    "statement": "Los billetes y monedas en euro empezaron a circular el 1 de enero de 1999, el mismo día que se creó la moneda.",
+    "answer": false,
+    "explanation": "Falso: en 1999 el euro fue solo dinero contable y electrónico; los billetes y monedas se introdujeron el 1 de enero de 2002 en doce países. El euro se convirtió en única moneda circulante en marzo de 2002.",
+    "source": {
+      "title": "Our money",
+      "url": "https://www.ecb.europa.eu/euro/intro/html/index.en.html",
+      "publisher": "European Central Bank",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-012",
+    "topic": "economia",
+    "statement": "La crisis financiera de 2008 se explica sobre todo por la quiebra de Bear Stearns, que fue la única causa del estallido.",
+    "answer": false,
+    "explanation": "Falso: Bear Stearns fue rescatado en marzo de 2008 para evitar su quiebra y la crisis se profundizó con la quiebra de Lehman en septiembre. La comisión financiera atribuye el desastre a la combinación de sobreendeudamiento, financiación a corto plazo y falta de supervisión.",
+    "source": {
+      "title": "September 2008: The Bankruptcy of Lehman",
+      "url": "https://fcic-static.law.stanford.edu/cdn_media/fcic-reports/fcic_final_report_chapter18.pdf",
+      "publisher": "Financial Crisis Inquiry Commission",
+      "year": 2011
+    }
+  },
+  {
+    "id": "econ-013",
+    "topic": "economia",
+    "statement": "Un saldo comercial favorable significa que un país importa más de lo que exporta.",
+    "answer": false,
+    "explanation": "Es al revés: un superávit o saldo favorable existe cuando las exportaciones superan a las importaciones; si las importaciones son mayores hay déficit. Favorable es una convención económica, no una garantía de que sea bueno.",
+    "source": {
+      "title": "Trade surplus",
+      "url": "https://www.britannica.com/topic/trade-surplus",
+      "publisher": "Encyclopaedia Britannica",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-014",
+    "topic": "economia",
+    "statement": "La inflación se mide exclusivamente con el Índice de Precios de Producción, que sigue los precios de los productores.",
+    "answer": false,
+    "explanation": "Falso: el indicador habitual para la inflación de los hogares es el IPC, que sigue una cesta de consumidor; el IPP mide precios en la salida de los productores y es una medida distinta, útil pero no la misma.",
+    "source": {
+      "title": "Consumer Price Index: Concepts",
+      "url": "https://www.bls.gov/opub/hom/cpi/concepts.htm",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2024
+    }
+  },
+  {
+    "id": "econ-015",
+    "topic": "economia",
+    "statement": "Noruega es un Estado miembro de la Unión Europea y usa el euro como moneda oficial.",
+    "answer": false,
+    "explanation": "Falso: Noruega no es miembro de la UE y no usa el euro; participa en el mercado interior único mediante el Espacio Económico Europeo con Islandia y Liechtenstein. El EEE excluye explícitamente la unión económica y monetaria.",
+    "source": {
+      "title": "EU relations with the European Economic Area",
+      "url": "https://www.consilium.europa.eu/en/policies/eu-eea-relations/",
+      "publisher": "Council of the EU",
+      "year": 2026
+    }
+  }
+]

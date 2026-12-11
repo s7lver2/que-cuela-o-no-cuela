@@ -1,0 +1,327 @@
+[
+  {
+    "id": "ia-001",
+    "topic": "ia",
+    "statement": "La prueba de Turing, propuesta por Alan Turing en 1950, mide si una máquina puede mantener una conversación indistinguible de una persona.",
+    "answer": true,
+    "explanation": "Turing la formuló como el juego de la imitación: no hace falta acertar, sino que el interrogador no distinga la máquina de una persona en una conversación. Su artículo se titula Computing Machinery and Intelligence.",
+    "source": {
+      "title": "Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "publisher": "Wikipedia",
+      "year": 1950
+    }
+  },
+  {
+    "id": "ia-002",
+    "topic": "ia",
+    "statement": "El transformer, introducido en 2017, procesa secuencias usando atención para ponderar qué partes de la entrada importan.",
+    "answer": true,
+    "explanation": "Su trabajo Attention Is All You Need propuso sustituir en gran medida convoluciones y recurrencias por mecanismos de atención. Eso permitió paralelizar el entrenamiento y es la base de muchos modelos actuales.",
+    "source": {
+      "title": "Transformer (deep learning architecture)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+      "publisher": "Wikipedia",
+      "year": 2017
+    }
+  },
+  {
+    "id": "ia-003",
+    "topic": "ia",
+    "statement": "GPT significa Generative Pre-trained Transformer y describe modelos entrenados primero con texto y luego para tareas concretas.",
+    "answer": true,
+    "explanation": "La etapa inicial aprende a predecir el siguiente token a partir de enormes corpus. Después se ajustan con instrucciones o retroalimentación para mejorar la utilidad y la seguridad.",
+    "source": {
+      "title": "Generative pre-trained transformer",
+      "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer",
+      "publisher": "Wikipedia",
+      "year": 2018
+    }
+  },
+  {
+    "id": "ia-004",
+    "topic": "ia",
+    "statement": "Los modelos de difusión generan imágenes empezando por ruido y aprenden a eliminarlo poco a poco.",
+    "answer": true,
+    "explanation": "Durante el entrenamiento se les añade ruido a imágenes reales y se les pide predecirlo o quitarlo. Al generar, parten de ruido aleatorio y van limpiando la imagen en varios pasos.",
+    "source": {
+      "title": "Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "publisher": "Wikipedia",
+      "year": 2015
+    }
+  },
+  {
+    "id": "ia-005",
+    "topic": "ia",
+    "statement": "El argumento de la habitación china, de John Searle en 1980, sostiene que simular comprensión no equivale a tenerla.",
+    "answer": true,
+    "explanation": "Searle imagina a una persona que sigue instrucciones en inglés para producir respuestas en chino correctas sin entender el idioma. Para él, manipular símbolos no basta para la conciencia o el significado.",
+    "source": {
+      "title": "Chinese room",
+      "url": "https://en.wikipedia.org/wiki/Chinese_room",
+      "publisher": "Wikipedia",
+      "year": 1980
+    }
+  },
+  {
+    "id": "ia-006",
+    "topic": "ia",
+    "statement": "La retropropagación calcula los gradientes del error respecto a los pesos para ajustarlos en el entrenamiento de una red neuronal.",
+    "answer": true,
+    "explanation": "Propaga la diferencia entre la salida esperada y la obtenida desde la salida hacia la entrada, capa por capa. Esos valores indican hacia dónde mover cada peso para reducir la pérdida.",
+    "source": {
+      "title": "Backpropagation",
+      "url": "https://en.wikipedia.org/wiki/Backpropagation",
+      "publisher": "Wikipedia",
+      "year": 1986
+    }
+  },
+  {
+    "id": "ia-007",
+    "topic": "ia",
+    "statement": "El sobreajuste ocurre cuando un modelo aprende muy bien los datos de entrenamiento pero falla con datos nuevos.",
+    "answer": true,
+    "explanation": "El modelo memoriza detalles o ruido específicos en vez del patrón general. La señal típica es un error de entrenamiento bajo y un error de validación o prueba que sube.",
+    "source": {
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "publisher": "Wikipedia",
+      "year": 1990
+    }
+  },
+  {
+    "id": "ia-008",
+    "topic": "ia",
+    "statement": "El aprendizaje por refuerzo entrena a un agente con recompensas y castigos según las acciones que lleva a cabo.",
+    "answer": true,
+    "explanation": "El agente prueba acciones, observa la recompensa o penalización y ajusta su política para obtener más beneficio con el tiempo. No siempre necesita ejemplos etiquetados de la solución ideal.",
+    "source": {
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-009",
+    "topic": "ia",
+    "statement": "MNIST es un conjunto de imágenes de dígitos manuscritos de 28 por 28 píxeles muy usado para entrenar y probar visión por computador.",
+    "answer": true,
+    "explanation": "Contiene 60.000 imágenes para entrenar y 10.000 para probar, con una etiqueta del dígito. Su tamaño y dificultad moderada lo convirtieron en una prueba estándar de clasificación.",
+    "source": {
+      "title": "MNIST database",
+      "url": "https://en.wikipedia.org/wiki/MNIST",
+      "publisher": "Wikipedia",
+      "year": 1998
+    }
+  },
+  {
+    "id": "ia-010",
+    "topic": "ia",
+    "statement": "Una alucinación en IA es una respuesta que suena fluida pero incluye datos falsos o inventados presentados como ciertos.",
+    "answer": true,
+    "explanation": "Los modelos de lenguaje generan texto plausible palabra a palabra y no consultan necesariamente una fuente verificable, así que pueden citar autores, fechas o cifras inexistentes.",
+    "source": {
+      "title": "Hallucination (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-011",
+    "topic": "ia",
+    "statement": "Las redes neuronales convolucionales usan capas que detectan patrones locales y son especialmente habituales en visión por computador.",
+    "answer": true,
+    "explanation": "Los filtros recorren la imagen compartiendo pesos, lo que aprovecha la estructura espacial y reduce parámetros frente a una red densa. Sirven para reconocer objetos, rostros y texturas.",
+    "source": {
+      "title": "Convolutional neural network",
+      "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network",
+      "publisher": "Wikipedia",
+      "year": 1998
+    }
+  },
+  {
+    "id": "ia-012",
+    "topic": "ia",
+    "statement": "En aprendizaje supervisado el modelo aprende a partir de ejemplos que ya incluyen la respuesta o la etiqueta correcta.",
+    "answer": true,
+    "explanation": "El algoritmo compara sus predicciones con las etiquetas y ajusta los parámetros para reducir el error. Cuando no hay etiquetas, se recurre a aprendizaje no supervisado o por refuerzo.",
+    "source": {
+      "title": "Supervised learning",
+      "url": "https://en.wikipedia.org/wiki/Supervised_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-013",
+    "topic": "ia",
+    "statement": "AlphaFold, de DeepMind, predice la estructura tridimensional de las proteínas a partir de su secuencia de aminoácidos.",
+    "answer": true,
+    "explanation": "Su versión 2 obtuvo resultados muy precisos en el reto CASP14 en 2020 y desde entonces se ha usado para explorar proteínas cuya estructura no se conocía. No resuelve por completo el plegamiento.",
+    "source": {
+      "title": "AlphaFold",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold",
+      "publisher": "Wikipedia",
+      "year": 2020
+    }
+  },
+  {
+    "id": "ia-014",
+    "topic": "ia",
+    "statement": "El aprendizaje supervisado no necesita datos etiquetados, porque el modelo descubre por sí solo la respuesta correcta.",
+    "answer": false,
+    "explanation": "Sin etiquetas no hay qué comparar para corregir el modelo. El aprendizaje supervisado depende de ejemplos con la respuesta, mientras que el no supervisado busca patrones sin esas respuestas.",
+    "source": {
+      "title": "Supervised learning",
+      "url": "https://en.wikipedia.org/wiki/Supervised_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-015",
+    "topic": "ia",
+    "statement": "Un modelo de lenguaje responde consultando una base de datos de hechos y devuelve solo lo que está ahí.",
+    "answer": false,
+    "explanation": "Los modelos de lenguaje generan texto de forma probabilística a partir de patrones aprendidos. Pueden alucinar y no siempre tienen acceso a una base de datos externa en el momento de responder.",
+    "source": {
+      "title": "Large language model",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-016",
+    "topic": "ia",
+    "statement": "La inteligencia artificial siempre necesita que alguien escriba reglas manuales para cada caso que pueda aparecer.",
+    "answer": false,
+    "explanation": "El aprendizaje automático busca patrones en datos y generaliza a casos nuevos sin reglas escritas una por una. Los sistemas simbólicos usan reglas, pero no son el único enfoque ni el dominante.",
+    "source": {
+      "title": "Machine learning",
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-017",
+    "topic": "ia",
+    "statement": "Un modelo de difusión crea imágenes combinando dos fotos y no usa ruido ni procesado iterativo.",
+    "answer": false,
+    "explanation": "La difusión parte de ruido aleatorio y va eliminándolo paso a paso con una red entrenada para eso. El resultado se genera desde una señal sin imagen inicial, no mezclando fotos.",
+    "source": {
+      "title": "Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "publisher": "Wikipedia",
+      "year": 2015
+    }
+  },
+  {
+    "id": "ia-018",
+    "topic": "ia",
+    "statement": "El sobreajuste es que un modelo generaliza tan bien que rendirá igual en datos de entrenamiento y nuevos.",
+    "answer": false,
+    "explanation": "Es lo contrario: el sobreajuste memoriza el conjunto de entrenamiento y rinde peor fuera de él. Un modelo bien generalizado muestra errores similares en entrenamiento y datos nuevos.",
+    "source": {
+      "title": "Overfitting",
+      "url": "https://en.wikipedia.org/wiki/Overfitting",
+      "publisher": "Wikipedia",
+      "year": 1990
+    }
+  },
+  {
+    "id": "ia-019",
+    "topic": "ia",
+    "statement": "Los transformers se basan solo en convoluciones locales y no necesitan atención entre las posiciones de la secuencia.",
+    "answer": false,
+    "explanation": "El transformer se define por su mecanismo de atención, que relaciona cada posición con las demás. Las convoluciones pueden aparecer en variantes, pero la atención es su rasgo central.",
+    "source": {
+      "title": "Transformer (deep learning architecture)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+      "publisher": "Wikipedia",
+      "year": 2017
+    }
+  },
+  {
+    "id": "ia-020",
+    "topic": "ia",
+    "statement": "El aprendizaje por refuerzo solo aprende cuando un humano corrige cada acción del agente.",
+    "answer": false,
+    "explanation": "El agente recibe recompensas o penalizaciones del entorno y aprende por ensayo y error. Las correcciones humanas pueden usarse en algunos casos, pero no son requisito.",
+    "source": {
+      "title": "Reinforcement learning",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-021",
+    "topic": "ia",
+    "statement": "La prueba de Turing sirve para medir si una máquina puede sentir emociones y tener conciencia.",
+    "answer": false,
+    "explanation": "La prueba original evalúa la imitación de una conversación, no emociones ni conciencia. Turing planteó un criterio observable de comportamiento, y la consciencia sigue siendo un problema abierto.",
+    "source": {
+      "title": "Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "publisher": "Wikipedia",
+      "year": 1950
+    }
+  },
+  {
+    "id": "ia-022",
+    "topic": "ia",
+    "statement": "AlphaFold fue desarrollado por Google Research para traducir texto a código y mejorar a los programadores.",
+    "answer": false,
+    "explanation": "AlphaFold es de DeepMind y predice estructuras de proteínas. La traducción texto a código corresponde a asistentes de programación basados en modelos de lenguaje, un área distinta.",
+    "source": {
+      "title": "AlphaFold",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold",
+      "publisher": "Wikipedia",
+      "year": 2020
+    }
+  },
+  {
+    "id": "ia-023",
+    "topic": "ia",
+    "statement": "El aprendizaje no supervisado necesita etiquetas de salida para entrenar el modelo.",
+    "answer": false,
+    "explanation": "Sin etiquetas el modelo busca estructuras en los datos, como agrupamientos o reducciones de dimensión. Con etiquetas hablamos de aprendizaje supervisado.",
+    "source": {
+      "title": "Unsupervised learning",
+      "url": "https://en.wikipedia.org/wiki/Unsupervised_learning",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  },
+  {
+    "id": "ia-024",
+    "topic": "ia",
+    "statement": "La prueba de Turing fue propuesta en 1980, cuando se popularizó la inteligencia artificial comercial.",
+    "answer": false,
+    "explanation": "Turing la presentó en su artículo de 1950, Computing Machinery and Intelligence. En 1980 ya había debates sobre consciencia y computación, pero la prueba es anterior.",
+    "source": {
+      "title": "Turing test",
+      "url": "https://en.wikipedia.org/wiki/Turing_test",
+      "publisher": "Wikipedia",
+      "year": 1950
+    }
+  },
+  {
+    "id": "ia-025",
+    "topic": "ia",
+    "statement": "La salida de un modelo generativo siempre es verdadera y se puede verificar sin contexto adicional.",
+    "answer": false,
+    "explanation": "Los modelos pueden producir afirmaciones falsas con total apariencia de exactitud. Por eso conviene contrastar con fuentes y comprobar cifras, citas y referencias antes de usar su salida.",
+    "source": {
+      "title": "Hallucination (artificial intelligence)",
+      "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+      "publisher": "Wikipedia",
+      "year": 2024
+    }
+  }
+]
